@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { Activity, LayoutDashboard, Stethoscope } from "lucide-react";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 const links = [
   { href: "/", label: "Overview", icon: Activity },
@@ -23,7 +24,8 @@ export function Navbar() {
           </span>
           <span className="text-sm sm:text-base">Gallstone Risk Study</span>
         </Link>
-        <nav className="flex items-center gap-1 rounded-xl bg-muted p-1">
+        <div className="flex items-center gap-2">
+          <nav className="flex items-center gap-1 rounded-xl bg-muted p-1">
           {links.map(({ href, label, icon: Icon }) => {
             const active = pathname === href;
             return (
@@ -41,8 +43,10 @@ export function Navbar() {
                 <span className="hidden sm:inline">{label}</span>
               </Link>
             );
-          })}
-        </nav>
+            })}
+          </nav>
+          <ThemeToggle />
+        </div>
       </div>
     </header>
   );

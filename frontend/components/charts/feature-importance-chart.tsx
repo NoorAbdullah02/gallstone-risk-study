@@ -7,8 +7,8 @@ export function FeatureImportanceChart({ data }: { data: [string, number][] }) {
 
   return (
     <ResponsiveContainer width="100%" height={340}>
-      <BarChart data={rows} layout="vertical" margin={{ top: 4, right: 24, left: 8, bottom: 4 }}>
-        <XAxis type="number" tick={{ fontSize: 11, fill: "var(--muted-foreground)" }} />
+      <BarChart data={rows} layout="vertical" margin={{ top: 8, right: 24, left: 8, bottom: 18 }}>
+        <XAxis type="number" tick={{ fontSize: 11, fill: "var(--muted-foreground)" }} tickMargin={6} />
         <YAxis
           type="category"
           dataKey="name"

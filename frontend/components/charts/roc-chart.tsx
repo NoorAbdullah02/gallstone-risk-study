@@ -13,26 +13,33 @@ export function RocChart({ nested, baseline }: { nested: CurvePoint[]; baseline:
   }));
 
   return (
-    <ResponsiveContainer width="100%" height={280}>
-      <LineChart data={data} margin={{ top: 10, right: 16, left: -16, bottom: 0 }}>
+    <ResponsiveContainer width="100%" height={300}>
+      <LineChart data={data} margin={{ top: 12, right: 18, left: 0, bottom: 44 }}>
         <CartesianGrid strokeDasharray="3 3" stroke="var(--border)" />
         <XAxis
           dataKey="fpr"
           type="number"
           domain={[0, 1]}
           tick={{ fontSize: 11, fill: "var(--muted-foreground)" }}
+          tickMargin={6}
           label={{ value: "False positive rate", position: "insideBottom", offset: -4, fontSize: 11, fill: "var(--muted-foreground)" }}
         />
         <YAxis
           domain={[0, 1]}
+          width={54}
           tick={{ fontSize: 11, fill: "var(--muted-foreground)" }}
-          label={{ value: "True positive rate", angle: -90, position: "insideLeft", fontSize: 11, fill: "var(--muted-foreground)" }}
+          tickMargin={4}
+          label={{ value: "True positive rate", angle: -90, position: "insideLeft", offset: 2, fontSize: 11, fill: "var(--muted-foreground)" }}
         />
         <Tooltip
           contentStyle={{ background: "var(--card)", border: "1px solid var(--border)", borderRadius: 10, fontSize: 12 }}
           formatter={(v) => (typeof v === "number" ? v.toFixed(3) : v)}
         />
-        <Legend wrapperStyle={{ fontSize: 12 }} />
+        <Legend
+          verticalAlign="bottom"
+          iconType="plainline"
+          wrapperStyle={{ fontSize: 12, paddingTop: 12 }}
+        />
         <Line
           type="monotone"
           dataKey="nested"

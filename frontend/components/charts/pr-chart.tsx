@@ -5,8 +5,8 @@ import type { CurvePoint } from "@/lib/api";
 
 export function PrChart({ data }: { data: CurvePoint[] }) {
   return (
-    <ResponsiveContainer width="100%" height={280}>
-      <AreaChart data={data} margin={{ top: 10, right: 16, left: -16, bottom: 0 }}>
+    <ResponsiveContainer width="100%" height={300}>
+      <AreaChart data={data} margin={{ top: 12, right: 18, left: 0, bottom: 34 }}>
         <defs>
           <linearGradient id="prFill" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor="var(--primary)" stopOpacity={0.35} />
@@ -19,12 +19,15 @@ export function PrChart({ data }: { data: CurvePoint[] }) {
           type="number"
           domain={[0, 1]}
           tick={{ fontSize: 11, fill: "var(--muted-foreground)" }}
+          tickMargin={6}
           label={{ value: "Recall", position: "insideBottom", offset: -4, fontSize: 11, fill: "var(--muted-foreground)" }}
         />
         <YAxis
           domain={[0, 1]}
+          width={54}
           tick={{ fontSize: 11, fill: "var(--muted-foreground)" }}
-          label={{ value: "Precision", angle: -90, position: "insideLeft", fontSize: 11, fill: "var(--muted-foreground)" }}
+          tickMargin={4}
+          label={{ value: "Precision", angle: -90, position: "insideLeft", offset: 2, fontSize: 11, fill: "var(--muted-foreground)" }}
         />
         <Tooltip
           contentStyle={{ background: "var(--card)", border: "1px solid var(--border)", borderRadius: 10, fontSize: 12 }}
