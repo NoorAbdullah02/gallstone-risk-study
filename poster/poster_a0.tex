@@ -165,7 +165,7 @@
   \end{tcolorbox}
 \end{minipage}
 
-\vspace{10mm}
+\vspace{4mm}
 
 % ==============================================================================
 % MAIN 3-COLUMN BODY
@@ -175,18 +175,18 @@
   % --- COL 1, CARD 1: INTRODUCTION ---
   \begin{tcolorbox}[postercard, title={1. Introduction \& Motivation}]
     \cardtext
-    Gallstone disease affects 10--15\% of adults globally and often progresses silently until acute biliary complications arise. Non-invasive risk stratification from routine laboratory and bioimpedance tests can prioritize high-risk patients for confirmatory ultrasonography.
-    \vspace{6mm}
+    Gallstone disease affects 6.1\% of adults worldwide, and the US alone performs $\sim$800\,000 cholecystectomies a year at $\sim$\$6.5\,billion [13]; most carriers progress silently until acute cholecystitis, cholangitis or gallstone pancreatitis makes surgery urgent. Routine laboratory and bioimpedance tests can therefore prioritize high-risk patients for confirmatory ultrasonography.
+    \vspace{4.5mm}
 
     However, ML pipelines on small clinical cohorts ($n < 500$) frequently suffer from \textbf{data leakage}: fitting imputation, outlier clipping, scaling, or feature selection on the \emph{full dataset} before cross-validation inflates AUC. We enforce a strictly \textbf{leakage-aware nested CV} framework for honest evaluation.
   \end{tcolorbox}
 
-  \vspace{19.8mm}
+  \vspace{4mm}
 
   % --- COL 1, CARD 2: OBJECTIVES ---
   \begin{tcolorbox}[postercard, title={2. Study Objectives}]
     \cardtext
-    \begin{itemize}[leftmargin=8mm, itemsep=6mm, topsep=2mm]
+    \begin{itemize}[leftmargin=8mm, itemsep=4.5mm, topsep=2mm]
       \item[\textcolor{GoldAccent}{\textbullet}] \textbf{Zero Data Leakage:} Fit all preprocessing, quantile clipping, clinical ratios, and feature selection strictly inside each training fold.
       \item[\textcolor{GoldAccent}{\textbullet}] \textbf{Honest Benchmarking:} Evaluate 18 locked configurations across Logistic Regression, RBF-SVM, Random Forest, Extra Trees, and HistGradientBoosting.
       \item[\textcolor{GoldAccent}{\textbullet}] \textbf{Biomarker Interpretability:} Quantify the dominant inflammatory, hematologic, and body-composition predictors.
@@ -194,7 +194,7 @@
     \end{itemize}
   \end{tcolorbox}
 
-  \vspace{17.8mm}
+  \vspace{5mm}
 
   % --- COL 1, CARD 3: METHODOLOGY & PIPELINE ---
   \begin{tcolorbox}[postercard, title={3. Dataset \& Leakage-Aware Pipeline}]
@@ -568,35 +568,40 @@
   \fill[GoldAccent] ([yshift=124mm]current page.south west) rectangle ([yshift=130mm]current page.south east);
 
   % References (Left/Center — Full Width, Large & Zero Dead Space)
-  % References (12 refs, four per column)
+  % References (13 refs: 4 + 5 + 4)
   \node[text=white, align=left, text width=585mm, anchor=north west]
     at ([xshift=22mm, yshift=117.5mm]current page.south west) {%
       {\bfseries\fontsize{28}{32}\selectfont\color{GoldLight} REFERENCES \& REPRODUCIBILITY\par}
-      \vspace{2.5mm}
+      \vspace{2mm}
       {\color{GoldAccent}\rule{585mm}{0.9mm}}\par
-      \vspace{3mm}
-      {\fontsize{16}{19}\selectfont\color{white}
+      \vspace{2.2mm}
+      {\fontsize{14.8}{16.1}\selectfont\color{white}
       \begin{minipage}[t]{184mm}
-        \textcolor{GoldAccent}{\textbf{[1]}} Esen, \.{I}., et al. (2024). Early prediction of gallstone disease with a machine learning-based method from bioimpedance and laboratory data. \emph{Medicine}, 103(8), e37258.\\[1.6mm]
-        \textcolor{GoldAccent}{\textbf{[2]}} Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. \emph{JMLR}, 12, 2825--2830.\\[1.6mm]
-        \textcolor{GoldAccent}{\textbf{[3]}} Varma, S., \& Simon, R. (2006). Bias in error estimation when using cross-validation for model selection. \emph{BMC Bioinformatics}, 7, 91.\\[1.6mm]
+        \textcolor{GoldAccent}{\textbf{[1]}} Esen, \.{I}., et al. (2024). Early prediction of gallstone disease with a machine learning-based method from bioimpedance and laboratory data. \emph{Medicine}, 103(8), e37258.\\[0.9mm]
+        \textcolor{GoldAccent}{\textbf{[2]}} Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. \emph{JMLR}, 12, 2825--2830.\\[0.9mm]
+        \textcolor{GoldAccent}{\textbf{[3]}} Varma, S., \& Simon, R. (2006). Bias in error estimation when using cross-validation for model selection. \emph{BMC Bioinformatics}, 7, 91.\\[0.9mm]
         \textcolor{GoldAccent}{\textbf{[4]}} Cawley, G. C., \& Talbot, N. L. C. (2010). On over-fitting in model selection and selection bias in performance evaluation. \emph{JMLR}, 11, 2079--2107.
       \end{minipage}\hfill
       \begin{minipage}[t]{184mm}
-        \textcolor{GoldAccent}{\textbf{[5]}} Brier, G. W. (1950). Verification of forecasts expressed in terms of probability. \emph{Mon. Weather Rev.}, 78(1), 1--3.\\[1.6mm]
-        \textcolor{GoldAccent}{\textbf{[6]}} Niculescu-Mizil, A., \& Caruana, R. (2005). Predicting good probabilities with supervised learning. \emph{Proc. ICML}, 625--632.\\[1.6mm]
-        \textcolor{GoldAccent}{\textbf{[7]}} Steyerberg, E. W., et al. (2010). Assessing the performance of prediction models: a framework for traditional and novel measures. \emph{Epidemiology}, 21(1), 128--138.\\[1.6mm]
-        \textcolor{GoldAccent}{\textbf{[8]}} Collins, G. S., et al. (2015). TRIPOD: transparent reporting of a multivariable prediction model. \emph{Ann. Intern. Med.}, 162(1), 55--63.
+        \textcolor{GoldAccent}{\textbf{[5]}} Brier, G. W. (1950). Verification of forecasts expressed in terms of probability. \emph{Mon. Weather Rev.}, 78(1), 1--3.\\[0.9mm]
+        \textcolor{GoldAccent}{\textbf{[6]}} Niculescu-Mizil, A., \& Caruana, R. (2005). Predicting good probabilities with supervised learning. \emph{Proc. ICML}, 625--632.\\[0.9mm]
+        \textcolor{GoldAccent}{\textbf{[7]}} Steyerberg, E. W., et al. (2010). Assessing the performance of prediction models: a framework for traditional and novel measures. \emph{Epidemiology}, 21(1), 128--138.\\[0.9mm]
+        \textcolor{GoldAccent}{\textbf{[8]}} Collins, G. S., et al. (2015). TRIPOD: transparent reporting of a multivariable prediction model. \emph{Ann. Intern. Med.}, 162(1), 55--63.\\[0.9mm]
+        \textcolor{GoldAccent}{\textbf{[9]}} Efron, B., \& Tibshirani, R. J. (1993). \emph{An Introduction to the Bootstrap}. Chapman \& Hall.
       \end{minipage}\hfill
       \begin{minipage}[t]{184mm}
-        \textcolor{GoldAccent}{\textbf{[9]}} Efron, B., \& Tibshirani, R. J. (1993). \emph{An Introduction to the Bootstrap}. Chapman \& Hall.\\[1.6mm]
-        \textcolor{GoldAccent}{\textbf{[10]}} Vickers, A. J., \& Elkin, E. B. (2006). Decision curve analysis: a novel method for evaluating prediction models. \emph{Med. Decis. Making}, 26(6), 565--574.\\[1.6mm]
-        \textcolor{GoldAccent}{\textbf{[11]}} Van Calster, B., et al. (2019). Calibration: the Achilles heel of predictive analytics. \emph{BMC Medicine}, 17, 230.\\[1.6mm]
-        \textcolor{GoldAccent}{\textbf{[12]}} Riley, R. D., et al. (2020). Calculating the sample size required for developing a clinical prediction model. \emph{BMJ}, 368, m441.
+        \textcolor{GoldAccent}{\textbf{[10]}} Vickers, A. J., \& Elkin, E. B. (2006). Decision curve analysis: a novel method for evaluating prediction models. \emph{Med. Decis. Making}, 26(6), 565--574.\\[0.9mm]
+        \textcolor{GoldAccent}{\textbf{[11]}} Van Calster, B., et al. (2019). Calibration: the Achilles heel of predictive analytics. \emph{BMC Medicine}, 17, 230.\\[0.9mm]
+        \textcolor{GoldAccent}{\textbf{[12]}} Riley, R. D., et al. (2020). Calculating the sample size required for developing a clinical prediction model. \emph{BMJ}, 368, m441.\\[0.9mm]
+        \textcolor{GoldAccent}{\textbf{[13]}} Wang, X., et al. (2024). Global epidemiology of gallstones in the 21st century: a systematic review and meta-analysis. \emph{Clin. Gastroenterol. Hepatol.}, 22(8), 1586--1595.
       \end{minipage}\par}
-      \vspace{3mm}
-      {\fontsize{18}{22}\selectfont\color{GoldLight}
-        \textbf{Data \& Code Availability:} UCI Gallstone dataset ($n{=}319$, SHA-256 verified) and the full deterministic nested-CV pipeline (seeds 42 \& 123) are released with metrics in \texttt{model/artifacts/}.\\[1.8mm]
+    };
+
+  % Availability lines: anchored to the page bottom so they can never clip
+  \node[text=GoldLight, align=left, text width=590mm, anchor=south west]
+    at ([xshift=22mm, yshift=10.5mm]current page.south west) {%
+      {\fontsize{17}{20.5}\selectfont\color{GoldLight}
+        \textbf{Data \& Code Availability:} UCI Gallstone dataset ($n{=}319$, SHA-256 verified) and the full deterministic nested-CV pipeline (seeds 42 \& 123) are released with metrics in \texttt{model/artifacts/}.\\[1.4mm]
         \textbf{Web Application:} \texttt{github.com/NoorAbdullah02/gallstone-risk-study}\quad$\cdot$\quad\textbf{Track:} CS, AI \& Data Science\par}
     };
 
