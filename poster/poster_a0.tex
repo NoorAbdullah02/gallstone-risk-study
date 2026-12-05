@@ -199,7 +199,7 @@
   % --- COL 1, CARD 3: METHODOLOGY & PIPELINE ---
   \begin{tcolorbox}[postercard, title={3. Dataset \& Leakage-Aware Pipeline}]
     \cardtext
-    \textbf{Cohort:} UCI Gallstone Dataset ($n = 319$ patients; $158$ positive, $161$ negative; $38$ demographic, bioimpedance, and lab predictors; SHA-256 verified).
+    \textbf{Cohort:} UCI Gallstone Dataset ($n = 319$; $158$ positive / $161$ negative; $38$ demographic, bioimpedance and lab predictors; SHA-256 \texttt{f8aaa71e}$\ldots$ verified).
     \vspace{6mm}
 
     \textbf{Fold-Local Clinical Feature Engineering:} $\text{CRP} \times \text{HGB}$, $\text{Age} \times \text{CRP}$, $\text{CRP}/\text{HGB}$, $\text{AST}/\text{ALT}$, $\text{ECW}/\text{TBW}$, $\text{TC}/\text{HDL}$, $\text{LDL}/\text{HDL}$, and $\log(1+\text{CRP})$.
@@ -376,10 +376,10 @@
         \draw[DeepTeal, line width=1.3pt] (45mm,0) -- (45mm,82mm);
         \draw[DeepTeal, line width=1.3pt] (0,41mm) -- (90mm,41mm);
 
-        \node[text=white, align=center] at (22.5mm,61.5mm) {\bfseries\fontsize{33}{36}\selectfont 140\\[2mm]\fontsize{16}{19}\selectfont True Neg (87.0\%)};
-        \node[text=TextDark, align=center] at (67.5mm,61.5mm) {\bfseries\fontsize{33}{36}\selectfont 21\\[2mm]\fontsize{16}{19}\selectfont False Pos};
-        \node[text=TextDark, align=center] at (22.5mm,20.5mm) {\bfseries\fontsize{33}{36}\selectfont 36\\[2mm]\fontsize{16}{19}\selectfont False Neg};
-        \node[text=white, align=center] at (67.5mm,20.5mm) {\bfseries\fontsize{33}{36}\selectfont 122\\[2mm]\fontsize{16}{19}\selectfont True Pos (77.2\%)};
+        \node[text=white, align=center] at (22.5mm,61.5mm) {\bfseries\fontsize{33}{36}\selectfont 140\\[2mm]\fontsize{14}{17}\selectfont True Neg (87.0\%)};
+        \node[text=TextDark, align=center] at (67.5mm,61.5mm) {\bfseries\fontsize{33}{36}\selectfont 21\\[2mm]\fontsize{14}{17}\selectfont False Pos (13.0\%)};
+        \node[text=TextDark, align=center] at (22.5mm,20.5mm) {\bfseries\fontsize{33}{36}\selectfont 36\\[2mm]\fontsize{14}{17}\selectfont False Neg (22.8\%)};
+        \node[text=white, align=center] at (67.5mm,20.5mm) {\bfseries\fontsize{33}{36}\selectfont 122\\[2mm]\fontsize{14}{17}\selectfont True Pos (77.2\%)};
 
         \node[font=\bfseries\fontsize{16}{19}\selectfont] at (22.5mm,87.5mm) {Pred 0};
         \node[font=\bfseries\fontsize{16}{19}\selectfont] at (67.5mm,87.5mm) {Pred 1};
@@ -449,7 +449,7 @@
     \vspace{6mm}
 
     \begin{center}
-    \begin{tikzpicture}[x=176mm, y=19mm]
+    \begin{tikzpicture}[x=190mm, y=19mm]
       \foreach \name/\val/\y in {
         {Vitamin D}/0.689/7,
         {CRP $\times$ HGB}/0.618/6,
@@ -467,13 +467,20 @@
       }
       \fill[GoldAccent, rounded corners=2mm] (0, 7.08) rectangle (0.689, 7.68);
       \node[anchor=west, font=\bfseries\fontsize{18}{20}\selectfont, color=DeepTeal] at (0.689+0.015, 7.36) {0.689};
+      % x-axis with ticks
+      \draw[CardBorder, line width=1.1pt] (0,-0.14) -- (0.80,-0.14);
+      \foreach \t in {0.2,0.4,0.6,0.8} {
+        \draw[CardBorder, line width=1.1pt] (\t,-0.14) -- (\t,-0.04);
+        \node[anchor=north, font=\fontsize{13}{15}\selectfont\color{TextMuted}] at (\t,-0.18) {\t};
+      }
+      \node[anchor=north, font=\fontsize{13.5}{16}\selectfont\color{TextMuted}] at (0.40,-0.52) {$|\beta|$ (standardized coefficient)};
     \end{tikzpicture}
     \end{center}
     \vspace{2mm}
     {\captiontext\textbf{Figure 3.} Top 8 standardized feature magnitudes ($|\beta|$) from the final regularized Logistic Regression model.}
   \end{tcolorbox}
 
-  \vspace{28mm}
+  \vspace{16.5mm}
 
   \begin{tcolorbox}[postercard, title={8. Candidate Models \& Clinical Software}]
     \smallcardtext
@@ -482,10 +489,10 @@
       \toprule
       \textbf{Model} & \textbf{Configuration} & \textbf{CV AUC} \\
       \midrule
-      \textbf{LR} & \textbf{Clinical FE, all, $C{=}0.1$} & \textbf{0.8922} \\
-      LR & Clinical FE, all, $C{=}1.0$ & 0.8920 \\
-      LR & Clinical FE, $k{=}22$, $C{=}1.0$ & 0.8811 \\
-      RBF-SVM & Clinical FE, $k{=}22$, $C{=}1.0$ & 0.8740 \\
+      \textbf{LR} & \textbf{Clinical FE, all, $C = 0.1$} & \textbf{0.8922} \\
+      LR & Clinical FE, all, $C = 1.0$ & 0.8920 \\
+      LR & Clinical FE, $k = 22$, $C = 1.0$ & 0.8811 \\
+      RBF-SVM & Clinical FE, $k = 22$, $C = 1.0$ & 0.8740 \\
       \bottomrule
     \end{tabular*}
 
@@ -528,12 +535,12 @@
       \fill[RiskMod] (74mm,0) rectangle (148mm,11mm);
       \fill[RiskHigh, rounded corners=1.5mm] (150mm,0) rectangle (231mm,11mm);
       \node[text=white, font=\bfseries\fontsize{15}{18}\selectfont] at (36mm,5.5mm) {LOW $<30\%$};
-      \node[text=white, font=\bfseries\fontsize{15}{18}\selectfont] at (111mm,5.5mm) {MODERATE $30$--$60$\%};
+      \node[text=DeepTeal, font=\bfseries\fontsize{15}{18}\selectfont] at (111mm,5.5mm) {MODERATE $30$--$60$\%};
       \node[text=white, font=\bfseries\fontsize{15}{18}\selectfont] at (190.5mm,5.5mm) {HIGH $\ge 60\%$};
     \end{tikzpicture}
   \end{tcolorbox}
 
-  \vspace{26.5mm}
+  \vspace{15mm}
 
   % --- COL 3, CARD 3: DISCUSSION, LIMITATIONS & CONCLUSION ---
   \begin{tcolorbox}[postercard, title={9. Discussion, Limitations \& Conclusion}]
