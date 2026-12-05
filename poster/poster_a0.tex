@@ -181,7 +181,7 @@
     However, ML pipelines on small clinical cohorts ($n < 500$) frequently suffer from \textbf{data leakage}: fitting imputation, outlier clipping, scaling, or feature selection on the \emph{full dataset} before cross-validation inflates AUC. We enforce a strictly \textbf{leakage-aware nested CV} framework for honest evaluation.
   \end{tcolorbox}
 
-  \vspace{16mm}
+  \vspace{17mm}
 
   % --- COL 1, CARD 2: OBJECTIVES ---
   \begin{tcolorbox}[postercard, title={2. Study Objectives}]
@@ -194,7 +194,7 @@
     \end{itemize}
   \end{tcolorbox}
 
-  \vspace{14mm}
+  \vspace{15mm}
 
   % --- COL 1, CARD 3: METHODOLOGY & PIPELINE ---
   \begin{tcolorbox}[postercard, title={3. Dataset \& Leakage-Aware Pipeline}]
@@ -202,8 +202,8 @@
     \textbf{Cohort:} UCI Gallstone Dataset ($n = 319$; $158$ positive / $161$ negative; $38$ demographic, bioimpedance and lab predictors; SHA-256 \texttt{f8aaa71e}$\ldots$ verified).
     \vspace{6mm}
 
-    \textbf{Fold-Local Clinical Feature Engineering:} $\text{CRP} \times \text{HGB}$, $\text{Age} \times \text{CRP}$, $\text{CRP}/\text{HGB}$, $\text{AST}/\text{ALT}$, $\text{ECW}/\text{TBW}$, $\text{TC}/\text{HDL}$, $\text{LDL}/\text{HDL}$, and $\log(1+\text{CRP})$.
-    \vspace{8mm}
+    \textbf{Fold-Local Clinical Feature Engineering:} 12 terms fitted inside each fold --- e.g.\ CRP$\times$HGB, Age$\times$CRP, BMI$\times$VFA, CRP/HGB, AST/ALT, ECW/TBW.
+    \vspace{6mm}
 
     % Native TikZ Pipeline Diagram
     \begin{center}
@@ -244,8 +244,8 @@
       \begin{minipage}[c]{0.54\linewidth}
         {\bfseries\color{DeepTeal}38 Predictors, 4 Domains:}\\[1.5mm]
         {\fontsize{19}{24}\selectfont
-        Demographics \textbf{5} \quad$\cdot$\quad Comorbidities \textbf{6}\\
-        Body Composition \textbf{14} \quad$\cdot$\quad Lab \textbf{13}}
+        Demographics \textbf{5} \quad$\cdot$\quad Comorbidities \textbf{5}\\
+        Body Composition \textbf{15} \quad$\cdot$\quad Lab \textbf{13}}
       \end{minipage}
     \end{tcolorbox}
   \end{tcolorbox}
@@ -326,7 +326,7 @@
     \end{center}
   \end{tcolorbox}
 
-  \vspace{24.5mm}
+  \vspace{24mm}
 
   % --- COL 2, CARD 2: CALIBRATION & CONFUSION MATRIX ---
   \begin{tcolorbox}[postercard, title={5. Calibration \& Classification Matrix}]
@@ -393,7 +393,7 @@
     \end{center}
   \end{tcolorbox}
 
-  \vspace{24.5mm}
+  \vspace{24mm}
 
   % --- COL 2, CARD 3: QUANTITATIVE METRICS TABLE (FULL-WIDTH, ZERO OVERFLOW) ---
   \begin{tcolorbox}[postercard, title={6. Summary of Quantitative Metrics}]
