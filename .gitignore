@@ -35,3 +35,8 @@ poster/*.fdb_latexmk
 # Editors
 .vscode/
 .idea/
+
+# Playbook print build
+playbook/*.aux
+playbook/*.log
+playbook/*.out

@@ -1,0 +1,280 @@
+% Print edition of the ISRC 2026 judge playbook.
+% One section per A4 page, tables set as unbreakable floats, body text 11pt.
+% Build: pdflatex -interaction=nonstopmode -halt-on-error playbook_print.tex
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[scaled=0.92]{helvet}
+\usepackage[a4paper,top=18mm,bottom=18mm,left=20mm,right=20mm]{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{fancyvrb}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{ink}{HTML}{0D1526}
+\definecolor{teal}{HTML}{0F766E}
+\definecolor{rulegray}{HTML}{9AA5B5}
+
+\color{ink}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\renewcommand{\familydefault}{\sfdefault}
+\urlstyle{same}
+\fvset{fontsize=\small,frame=single,framerule=0.3pt,rulecolor=\color{rulegray},framesep=6pt}
+
+\setlist[itemize]{leftmargin=6mm,itemsep=2pt,topsep=2pt}
+\setlist[enumerate]{leftmargin=7mm,itemsep=2pt,topsep=2pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height \headrulewidth\hfill}}
+\fancyhead[L]{\footnotesize\color{teal}ISRC 2026 \textperiodcentered{} Judge-Winning Playbook}
+\fancyhead[R]{\footnotesize\color{teal}Poster ISRC-2026-1506}
+\fancyfoot[C]{\footnotesize\color{rulegray}Page \thepage{} of \pageref{LastPage}}
+
+% Section opener: every section starts at the top of a fresh page.
+\newcommand{\sectionpage}[2]{%
+  \clearpage
+  \section*{#1}
+  \vspace{-4pt}
+  {\color{teal}\rule{\textwidth}{1.2pt}}
+  \vspace{2pt}
+  \markboth{#2}{#2}%
+}
+
+
+\newcommand{\pitch}[1]{%
+  \begin{center}
+  \begin{minipage}{0.95\textwidth}
+  \colorbox{teal!7}{\parbox{\dimexpr\linewidth-2\fboxsep}{\itshape #1}}
+  \end{minipage}
+  \end{center}
+}
+
+\setlength{\emergencystretch}{2em}
+
+\begin{document}
+
+% ---------------------------------------------------------------- title page
+\begin{center}
+  {\color{teal}\large\bfseries ISRC 2026}\\[2pt]
+  {\LARGE\bfseries Judge-Winning Playbook}\\[10pt]
+  {\large Gallstone Risk Study \textperiodcentered{} leakage-aware ML evaluation}
+\end{center}
+
+\vspace{6mm}
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Poster} & ISRC-2026-1506 \\
+\textbf{Tag} & M-P1-47 \\
+\textbf{Shift} & Morning \textperiodcentered{} hang 7:30--8:00 AM \textperiodcentered{} remove 1:00--1:20 PM \\
+\textbf{Code} & \href{https://github.com/NoorAbdullah02/gallstone-risk-study}{github.com/NoorAbdullah02/gallstone-risk-study} \\
+\textbf{Live app} & \href{https://gallstone-risk-study.onrender.com}{gallstone-risk-study.onrender.com} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\vfill
+{\footnotesize\color{rulegray}Printed A4 edition. Every section starts on its own page and no table is split across pages.}
+
+% ------------------------------------------------------------- 0
+\sectionpage{0. First, a blocking problem}{0. First, a blocking problem}
+
+Your deployed site \textbf{is live} --- checked 5 December 2026:
+
+\begin{Verbatim}
+GET https://gallstone-risk-study.onrender.com/api/health  ->  200
+{"status":"ok","model":"gallstone-risk-logreg"}
+\end{Verbatim}
+
+Render still suspends a free service when its instance hours run out or the service is stopped, and a free instance sleeps after 15 minutes idle (cold start \ensuremath{\approx} 50\,s). A judge scanning the QR must never hit either.
+
+\textbf{Before the conference (do both):}
+
+\begin{enumerate}
+  \item Keep it awake on the day: point a free uptime pinger at \texttt{/api/health} every 10 minutes, starting the night before.
+  \item Keep the fallback ready: the laptop demo in \S4, plus the GitHub link \url{https://github.com/NoorAbdullah02/gallstone-risk-study} on the poster and on your A4 handout, so a suspended site never blocks a judge.
+\end{enumerate}
+
+Do this \textbf{today}, not on 27 December.
+
+% ------------------------------------------------------------- 1
+\sectionpage{1. Your winning angle (say this, not ``we got 89\%'')}{1. Winning angle}
+
+Fifty posters will claim high accuracy. Almost none will show what you show. Your differentiator is one sentence:
+
+\pitch{``Most small-cohort ML papers report a number that is inflated by data leakage. We built a protocol that cannot leak, and we report what survives it.''}
+
+Everything on the poster supports that single claim:
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.36\textwidth}X@{}}
+\toprule
+\textbf{What judges see elsewhere} & \textbf{What you show} \\
+\midrule
+``AUC 0.99, 99\% accuracy'' & AUC \textbf{0.8897 \ensuremath{\pm} 0.0473} across 10 outer folds \\
+One random split & 2 seeds \ensuremath{\times} 5 outer folds \ensuremath{\times} 3 inner folds, 18 candidates \\
+Feature selection on full data & everything fit \textbf{inside} the training fold \\
+No baseline & fixed LR baseline \textbf{0.8838} drawn on the same axes \\
+Accuracy only & calibration (Brier \textbf{0.1252}) + confusion matrix + bootstrap CI \\
+``clinically validated'' & explicit ``exploratory, not for diagnosis'' caveat \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Honesty is the \emph{novelty} here. Present it as rigour, never as an apology.
+
+% ------------------------------------------------------------- 2
+\sectionpage{2. The 30-second pitch (memorise verbatim)}{2. The 30-second pitch}
+
+\pitch{``Gallstone disease is common but often silent, and ultrasound is the only reliable confirmation --- so a cheap pre-screening score from routine bloods and body-composition data would help decide who needs imaging.
+
+We took the public UCI cohort of 319 patients and asked a stricter question than usual: how much of the reported performance is real? So we ran a fully nested cross-validation --- feature engineering, clipping, imputation, scaling and model selection all fit inside the training fold only --- across 18 configurations from logistic regression to gradient boosting.
+
+Regularised logistic regression won in ten out of ten folds at AUC 0.89, it is well calibrated, and it is deployed as a working web app. The headline is not the number --- it is that the number survives a protocol designed to destroy it.''}
+
+Then \textbf{stop talking} and let them ask. Do not fill silence with more numbers.
+
+% ------------------------------------------------------------- 3
+\sectionpage{3. The 2-minute poster walk (in this order)}{3. The 2-minute poster walk}
+
+Point at the poster as you speak --- judges follow hands, not paragraphs.
+
+\begin{enumerate}
+  \item \textbf{KEY FINDING banner (top).} ``One line: fold-local preprocessing, regularised LR, AUC 0.8897, Brier 0.1252.''
+  \item \textbf{Card 1 \ensuremath{\rightarrow} 2 (why).} ``Leakage is the failure mode in small-cohort ML. These are our four objectives.''
+  \item \textbf{Card 3 (how).} ``319 patients, 38 predictors, 12 fold-local derived terms, then a 5-fold outer / 3-fold inner nested loop.''
+  \item \textbf{Card 4 + 6 (results).} ``ROC 0.896 pooled versus 0.870 baseline; per-fold strip shows the variance --- two folds near 0.83, two above 0.93. We show the spread, not just the mean.''
+  \item \textbf{Card 5 + 7 (why it is trustworthy).} ``Calibration curve is close to the diagonal, Brier 0.125; and the drivers are interpretable --- vitamin D, CRP\ensuremath{\times}haemoglobin, age\ensuremath{\times}CRP, body composition.''
+  \item \textbf{Card 8 (so what).} ``It ships: Next.js front end, FastAPI, a locked joblib pipeline, one Docker image. Scan this and enter a patient.''
+\end{enumerate}
+
+% ------------------------------------------------------------- 4
+\sectionpage{4. Live demo script (offline-proof)}{4. Live demo script}
+
+Local demo is already verified on your machine:
+
+\begin{Verbatim}
+cd /home/noor/gallstone-risk-study
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+cd frontend && npm ci && npm run build && cd ..
+uvicorn backend.main:app --host 127.0.0.1 --port 8000
+# open http://127.0.0.1:8000
+\end{Verbatim}
+
+\textbf{Demo in 40 seconds, three cases} (verified responses):
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.34\textwidth}p{0.28\textwidth}X@{}}
+\toprule
+\textbf{Case} & \textbf{Story} & \textbf{Output} \\
+\midrule
+Young, lean, CRP 1.2, vitamin D 48 & ``healthy control'' & \ensuremath{\approx} \textbf{0.42}, Moderate \\
+Cohort-average patient & ``typical referral'' & \ensuremath{\approx} \textbf{0.61}, High \\
+68 y, BMI 34, CRP 22, vitamin D 8, Hb 11.2 & ``textbook high risk'' & \ensuremath{\approx} \textbf{1.00}, High \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Then click \textbf{Results} and show the calibration curve and the confusion matrix live --- ``the app and the poster read the same \texttt{metrics.json}.''
+
+\textbf{Rules:} pre-load the app before judges arrive; keep a browser tab already on \texttt{/predict}; never type during a demo --- use the three saved cases; have a screen recording as last resort.
+
+% ------------------------------------------------------------- 5
+\sectionpage{5. The eight questions you will be asked}{5. The eight questions}
+
+\textbf{1. ``Why only 0.89? Other posters report 0.99.''}\\
+``That 0.99 is usually leakage --- scaling or feature selection fitted before the split. When we fit everything inside the fold, 0.89 is what remains. We also drew the fixed baseline at 0.8838 on the same axes, so the gain is visible and honest.''
+
+\textbf{2. ``Is this clinically usable?''}\\
+``No --- and we say so on the poster. It is exploratory development evidence on a reused public dataset, with no external cohort. The contribution is the protocol and the deployable tool, not a diagnostic device.''
+
+\textbf{3. ``Why logistic regression and not XGBoost?''}\\
+``It was selected in 10 of 10 outer folds. With 319 patients and 38 predictors a regularised linear model is the parsimonious choice, it is calibrated out of the box (Brier 0.125), and it is explainable to a clinician --- the top drivers are vitamin D, CRP\ensuremath{\times}Hb and age\ensuremath{\times}CRP.''
+
+\textbf{4. ``Isn't 319 patients too few?''}\\
+``It is a constraint we state openly. Ten nested folds are not ten independent cohorts --- same patients, different partitions. That is exactly why we report a \ensuremath{\pm}SD band and a bootstrap CI [0.8606, 0.9296] instead of a single number.''
+
+\textbf{5. ``How did you handle class imbalance?''}\\
+``The cohort is essentially balanced --- 158 positive, 161 negative --- so no resampling was needed. Decision threshold is 0.50, and the app exposes probability, not just a label.''
+
+\clearpage
+\noindent{\color{teal}\small\bfseries 5. The eight questions you will be asked (continued)}
+\par\vspace{2pt}
+{\color{teal}\rule{\textwidth}{1.2pt}}
+\par\vspace{6pt}
+\noindent\textbf{6. ``What is actually new here?''}\\
+``Three things: a leakage-aware nested protocol applied consistently to a small clinical cohort, an explicit calibration and baseline comparison rather than a single AUC, and a reproducible deployment --- locked pipeline, SHA-256-verified data, one-command app.''
+
+\textbf{7. ``How does the software work?''}\\
+``Next.js 16 static front end \ensuremath{\rightarrow} FastAPI (\texttt{/api/predict}, \texttt{/api/metrics}) \ensuremath{\rightarrow} a locked joblib pipeline: clip \ensuremath{\rightarrow} impute \ensuremath{\rightarrow} scale \ensuremath{\rightarrow} logistic regression. One Docker image serves both, so there is no separate frontend service to fall over.''
+
+\textbf{8. ``What would you do next?''}\\
+``Prospective or external validation on a second hospital's data, a decision-curve analysis to show net clinical benefit at a chosen threshold, and a prospective silent trial where the score is computed but not shown to clinicians.''
+
+% ------------------------------------------------------------- 6
+\sectionpage{6. How the rubric is scored --- and where you win}{6. How the rubric is scored}
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}p{0.17\textwidth}X@{}}
+\toprule
+\textbf{Criterion} & \textbf{Typical weight} & \textbf{Your move} \\
+\midrule
+Novelty / originality & 20--25\% & Frame \textbf{leakage-aware evaluation} as the contribution, not the disease prediction \\
+Methodology / rigour & 25--30\% & Nested CV, baseline, calibration, CI, per-fold spread --- you are strong here; spend time here \\
+Results / significance & 20\% & Lead with 0.8897 \ensuremath{\pm} 0.0473 and Brier 0.1252, never a lone 0.99 \\
+Presentation / clarity & 20\% & Poster is dense but structured; use the 6-stop walk so they never read alone \\
+Impact / applicability & 15\% & The working app + the ``who needs ultrasound'' framing \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Highest-leverage 10 seconds:} the per-fold strip (Figure 3). Point at the two low folds and say ``we show the bad folds too.'' Judges remember that.
+
+% ------------------------------------------------------------- 7
+\sectionpage{7. Day-of checklist}{7. Day-of checklist}
+
+\begin{itemize}[label=$\square$,leftmargin=8mm]
+  \item Site resumed and \textbf{pinged} at 7:00 AM; QR tested on your own phone from 2\,m away
+  \item Laptop charged + charger; phone hotspot tested; offline demo pre-loaded
+  \item A0 printed, matte, no glare; spare A4 copies (5) for judges who ask
+  \item A4 PDF on a USB stick and in your email drafts
+  \item One-page cheat sheet with: 0.8897, 0.0473, 0.8838, 0.8961, 81.98\%, 77.22/86.96, Brier 0.1252, 319/158/161, 38, 18, 10/10
+  \item Business card or A4 with the QR + GitHub link
+  \item Arrive 7:15, hang by 7:40, stand \textbf{beside} the poster (not behind it)
+\end{itemize}
+
+% ------------------------------------------------------------- 8
+\sectionpage{8. Never say}{8. Never say}
+
+\begin{itemize}
+  \item ``99\% accurate'' / ``AI diagnoses gallstones''
+  \item ``Clinically validated'' / ``ready for hospitals''
+  \item ``We beat the state of the art'' --- you compared to a baseline, not to the literature
+  \item ``It's just a student project'' --- it is a rigorous evaluation with a shipped tool
+\end{itemize}
+
+Replace each with the honest version in \S5. Judges reward the correction; they punish the overclaim.
+
+\end{document}
