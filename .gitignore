@@ -22,6 +22,7 @@ Thumbs.db
 # Claude Code local config & handoff
 .claude/
 CLAUDE_POSTER_HANDOFF.md
+ISRC_2026_Presentation_Prep.pdf
 
 # LaTeX build artifacts
 poster/*.aux
