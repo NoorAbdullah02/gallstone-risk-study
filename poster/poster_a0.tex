@@ -32,6 +32,11 @@
 \definecolor{MatrixLow}{RGB}{226,240,237}
 \definecolor{MatrixHigh}{RGB}{13,79,68}
 
+% Prevent justified paragraphs from stretching math relation/operator spacing
+\thickmuskip=5mu
+\medmuskip=4mu
+\thinmuskip=3mu
+
 \pagestyle{empty}
 \pagecolor{PageBg}
 \color{TextDark}
@@ -78,7 +83,7 @@
   \node[fill=white, draw=GoldAccent, line width=2.4pt, rounded corners=5mm, inner sep=4mm, minimum width=116mm, minimum height=78mm, anchor=north west]
     at ([xshift=20mm, yshift=-16mm]current page.north west)
     {\includegraphics[height=64mm, keepaspectratio]{assets/10-Year_Anniversary_Logo.png}};
-  \node[fill=TealMid, draw=GoldAccent, line width=1.4pt, rounded corners=3mm, inner sep=3mm, minimum width=116mm, anchor=north west, text=GoldLight, font=\bfseries\fontsize{17}{20}\selectfont, align=center]
+  \node[fill=TealMid, draw=GoldAccent, line width=1.4pt, rounded corners=3mm, inner sep=3mm, minimum width=124mm, anchor=north west, text=GoldLight, font=\bfseries\fontsize{18.5}{22}\selectfont, align=center]
     at ([xshift=20mm, yshift=-102mm]current page.north west)
     {28 December 2026\\University of Dhaka};
 
@@ -86,9 +91,10 @@
   \node[fill=white, draw=GoldAccent, line width=2.4pt, rounded corners=5mm, inner sep=4mm, minimum width=116mm, minimum height=78mm, anchor=north east]
     at ([xshift=-20mm, yshift=-16mm]current page.north east)
     {\includegraphics[height=64mm, keepaspectratio]{assets/ISRC_Conference_Logo.png}};
-  \node[fill=GoldAccent, draw=white, line width=1.6pt, rounded corners=3mm, inner sep=3mm, minimum width=116mm, anchor=north east, text=DeepTeal, font=\bfseries\fontsize{17.5}{20.5}\selectfont, align=center]
+  \node[fill=GoldAccent, draw=white, line width=1.6pt, rounded corners=3mm, inner sep=3mm, minimum width=124mm, anchor=north east, text=DeepTeal, font=\bfseries\fontsize{18.5}{22}\selectfont, align=center]
     at ([xshift=-20mm, yshift=-102mm]current page.north east)
-    {Tag: M-P1-47\\ID: ISRC-2026-1506};
+    {Tag: M-P1-47\\ID: ISRC-2026-1506\\[0.8mm]
+     {\fontsize{14.5}{17.5}\selectfont Morning Shift $\cdot$ Hang 7:30--8:00 AM}};
 
   % Conference Badge + Title + Authors + Affiliation (Centered, Full Vertical Fill)
   \node[text=white, align=flush center, text width=540mm, anchor=north]
@@ -110,10 +116,22 @@
         Bangladesh Army University of Engineering \& Technology,\\
         Qadirabad Cantonment, Natore-6431, Bangladesh\par}
       \vspace{4mm}
+      {\color{GoldAccent}\rule{330mm}{0.9mm}}\par
+      \vspace{4mm}
       {\bfseries\fontsize{22}{26}\selectfont\color{GoldLight}
         $^{*}$\texttt{sheikhnoorabdullah02@gmail.com} \quad|\quad
         \texttt{mabsurahahadpuspita@gmail.com} \quad|\quad
         Track: CS, AI \& Data Science\par}
+    };
+
+  % --- KEY FINDING BANNER (fills the header base, zero dead space) ---
+  \node[fill=TealMid, draw=GoldAccent, line width=1.6pt, rounded corners=5mm,
+        inner sep=5.5mm, text width=768mm, align=left, text=white, anchor=north]
+    at ([yshift=-157mm]current page.north) {%
+      {\bfseries\fontsize{19}{23}\selectfont\color{GoldAccent} KEY FINDING}\quad
+      {\fontsize{24}{30}\selectfont
+        Fold-local preprocessing + regularized LR ($C{=}0.1$): \textbf{AUC 0.8897 $\pm$ 0.0473} over
+        10 outer folds, well calibrated (\textbf{Brier 0.1252}).}%
     };
 \end{tikzpicture}
 
@@ -514,15 +532,17 @@
   \node[text=white, align=left, text width=595mm, anchor=north west]
     at ([xshift=22mm, yshift=115mm]current page.south west) {
       {\bfseries\fontsize{29}{33}\selectfont\color{GoldLight} REFERENCES \& REPRODUCIBILITY\par}
-      \vspace{4mm}
+      \vspace{2.5mm}
+      {\color{GoldAccent}\rule{585mm}{0.9mm}}\par
+      \vspace{3.5mm}
       {\fontsize{22}{28}\selectfont\color{white}
       \begin{minipage}[t]{290mm}
-        \textbf{[1]} Esen, I.\ et al.\ (2024). Early prediction of gallstone disease with ML from bioimpedance and lab data. \emph{Medicine}, 103(8), e37258.\\[3mm]
-        \textbf{[2]} Pedregosa, F.\ et al.\ (2011). Scikit-learn: Machine Learning in Python. \emph{JMLR}, 12, 2825--2830.
+        \textcolor{GoldAccent}{\textbf{[1]}} Esen, I.\ et al.\ (2024). Early prediction of gallstone disease with ML from bioimpedance and lab data. \emph{Medicine}, 103(8), e37258.\\[3mm]
+        \textcolor{GoldAccent}{\textbf{[2]}} Pedregosa, F.\ et al.\ (2011). Scikit-learn: Machine Learning in Python. \emph{JMLR}, 12, 2825--2830.
       \end{minipage}\hfill
       \begin{minipage}[t]{290mm}
-        \textbf{[3]} Varma, S.\ \& Simon, R.\ (2006). Bias in error estimation when using CV for model selection. \emph{BMC Bioinformatics}, 7, 91.\\[3mm]
-        \textbf{[4]} Cawley, G.\ C.\ \& Talbot, N.\ L.\ C.\ (2010). Over-fitting in model selection. \emph{JMLR}, 11, 2079--2107.
+        \textcolor{GoldAccent}{\textbf{[3]}} Varma, S.\ \& Simon, R.\ (2006). Bias in error estimation when using CV for model selection. \emph{BMC Bioinformatics}, 7, 91.\\[3mm]
+        \textcolor{GoldAccent}{\textbf{[4]}} Cawley, G.\ C.\ \& Talbot, N.\ L.\ C.\ (2010). Over-fitting in model selection. \emph{JMLR}, 11, 2079--2107.
       \end{minipage}\par}
       \vspace{5mm}
       {\fontsize{21}{27}\selectfont\color{GoldLight}
@@ -541,6 +561,8 @@
           {\bfseries\fontsize{52}{56}\selectfont\color{DeepTeal} M-P1-47}%
         }\\[3mm]
         {\bfseries\fontsize{21}{25}\selectfont\color{white} Poster ID: ISRC-2026-1506\par}
+        \vspace{2mm}
+        {\fontsize{15.5}{19}\selectfont\color{DeepTeal} Morning Shift: hang 7:30--8:00 AM $\cdot$ remove 1:00--1:20 PM\par}
       \end{minipage}
     };
 \end{tikzpicture}
