@@ -19,8 +19,17 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 
-# Claude Code local config
+# Claude Code local config & handoff
 .claude/
+CLAUDE_POSTER_HANDOFF.md
+
+# LaTeX build artifacts
+poster/*.aux
+poster/*.log
+poster/*.out
+poster/*.toc
+poster/*.fls
+poster/*.fdb_latexmk
 
 # Editors
 .vscode/
