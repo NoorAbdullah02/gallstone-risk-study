@@ -91,8 +91,10 @@
     {Tag: M-P1-47\\ID: ISRC-2026-1506};
 
   % Conference Badge + Title + Authors + Affiliation (Centered, Full Vertical Fill)
-  \node[text=white, align=center, text width=540mm, anchor=north]
-    at ([yshift=-12mm]current page.north) {
+  \node[text=white, align=flush center, text width=540mm, anchor=north]
+    at ([yshift=-12mm]current page.north) {%
+      \spaceskip=0pt
+      \leftskip=0pt plus 1fil \rightskip=0pt plus 1fil \parfillskip=0pt plus 1fil
       \tcbox[enhanced, colback=TealMid, colframe=GoldAccent, boxrule=1.6pt, arc=3.5mm, left=9mm, right=9mm, top=3mm, bottom=3mm, on line]{%
         {\bfseries\fontsize{20}{23}\selectfont\color{GoldLight} 2ND INTERNATIONAL STUDENT RESEARCH CONFERENCE (ISRC 2026)}%
       }\\[6mm]
@@ -206,7 +208,28 @@
     \end{tikzpicture}
     \end{center}
     \vspace{4mm}
-    \smallcardtext\textbf{Stack:} Python 3.12, Scikit-learn, Joblib, FastAPI, Next.js 16 (TypeScript).
+    \smallcardtext\textbf{Stack:} Python 3.12, Scikit-learn, FastAPI, Next.js 16.
+
+    \vspace{5mm}
+    % --- DATASET PROFILE STRIP (fills lower column space) ---
+    \begin{tcolorbox}[colback=PageBg, colframe=CardBorder, boxrule=1pt, arc=2.5mm, left=5mm, right=5mm, top=3.5mm, bottom=3.5mm]
+      \smallcardtext
+      \begin{minipage}[c]{0.46\linewidth}
+        {\bfseries\color{DeepTeal}Class Balance ($n=319$)}\\[2mm]
+        \begin{tikzpicture}
+          \fill[DeepTeal, rounded corners=1.2mm] (0,0) rectangle (47.5mm,9mm);
+          \fill[GoldAccent, rounded corners=1.2mm] (47.5mm,0) rectangle (95mm,9mm);
+          \node[text=white, font=\bfseries\fontsize{13.5}{15.5}\selectfont] at (23.75mm,4.5mm) {158 (49.5\%)};
+          \node[text=DeepTeal, font=\bfseries\fontsize{13.5}{15.5}\selectfont] at (71.25mm,4.5mm) {161 (50.5\%)};
+        \end{tikzpicture}
+      \end{minipage}\hfill
+      \begin{minipage}[c]{0.54\linewidth}
+        {\bfseries\color{DeepTeal}38 Predictors, 4 Domains:}\\[1.5mm]
+        {\fontsize{19}{24}\selectfont
+        Demographics \textbf{5} \quad$\cdot$\quad Comorbidities \textbf{6}\\
+        Body Composition \textbf{14} \quad$\cdot$\quad Lab \textbf{13}}
+      \end{minipage}
+    \end{tcolorbox}
   \end{tcolorbox}
 \end{minipage}%
 \hspace*{18mm}%
@@ -488,18 +511,22 @@
 
   % References (Left/Center — Full Width, Large & Zero Dead Space)
   \node[text=white, align=left, text width=595mm, anchor=north west]
-    at ([xshift=22mm, yshift=114mm]current page.south west) {
-      {\bfseries\fontsize{28}{32}\selectfont\color{GoldLight} REFERENCES \& REPRODUCIBILITY\par}
-      \vspace{3.5mm}
-      {\fontsize{20.5}{26}\selectfont\color{white}
+    at ([xshift=22mm, yshift=115mm]current page.south west) {
+      {\bfseries\fontsize{29}{33}\selectfont\color{GoldLight} REFERENCES \& REPRODUCIBILITY\par}
+      \vspace{4mm}
+      {\fontsize{22}{28}\selectfont\color{white}
       \begin{minipage}[t]{290mm}
-        \textbf{[1]} Esen, I.\ et al.\ (2024). Early prediction of gallstone disease with ML from bioimpedance and lab data. \emph{Medicine}, 103(8), e37258.\\[2.5mm]
+        \textbf{[1]} Esen, I.\ et al.\ (2024). Early prediction of gallstone disease with ML from bioimpedance and lab data. \emph{Medicine}, 103(8), e37258.\\[3mm]
         \textbf{[2]} Pedregosa, F.\ et al.\ (2011). Scikit-learn: Machine Learning in Python. \emph{JMLR}, 12, 2825--2830.
       \end{minipage}\hfill
       \begin{minipage}[t]{290mm}
-        \textbf{[3]} Varma, S.\ \& Simon, R.\ (2006). Bias in error estimation when using CV for model selection. \emph{BMC Bioinformatics}, 7, 91.\\[2.5mm]
+        \textbf{[3]} Varma, S.\ \& Simon, R.\ (2006). Bias in error estimation when using CV for model selection. \emph{BMC Bioinformatics}, 7, 91.\\[3mm]
         \textbf{[4]} Cawley, G.\ C.\ \& Talbot, N.\ L.\ C.\ (2010). Over-fitting in model selection. \emph{JMLR}, 11, 2079--2107.
       \end{minipage}\par}
+      \vspace{5mm}
+      {\fontsize{21}{27}\selectfont\color{GoldLight}
+        \textbf{Data \& Code Availability:} UCI Gallstone dataset ($n=319$, SHA-256 verified) and the full deterministic nested-CV pipeline (seeds 42 \& 123) are released with metrics in \texttt{model/artifacts/}.\\[2.5mm]
+        \textbf{Web Application:} \texttt{github.com/NoorAbdullah02/gallstone-risk-study}\quad$\cdot$\quad\textbf{Track:} CS, AI \& Data Science\par}
     };
 
   % Bottom-Right Display Tag & Poster ID Box (Large High-Contrast Gold + White Pill)
