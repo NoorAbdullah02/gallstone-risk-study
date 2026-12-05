@@ -181,7 +181,7 @@
     However, ML pipelines on small clinical cohorts ($n < 500$) frequently suffer from \textbf{data leakage}: fitting imputation, outlier clipping, scaling, or feature selection on the \emph{full dataset} before cross-validation inflates AUC. We enforce a strictly \textbf{leakage-aware nested CV} framework for honest evaluation.
   \end{tcolorbox}
 
-  \vspace{17mm}
+  \vspace{19.8mm}
 
   % --- COL 1, CARD 2: OBJECTIVES ---
   \begin{tcolorbox}[postercard, title={2. Study Objectives}]
@@ -194,7 +194,7 @@
     \end{itemize}
   \end{tcolorbox}
 
-  \vspace{15mm}
+  \vspace{17.8mm}
 
   % --- COL 1, CARD 3: METHODOLOGY & PIPELINE ---
   \begin{tcolorbox}[postercard, title={3. Dataset \& Leakage-Aware Pipeline}]
@@ -315,7 +315,7 @@
           \node[font=\bfseries\fontsize{17}{20}\selectfont, rotate=90] at (-0.20,0.5) {Precision};
           \node[draw=CardBorder, fill=white, rounded corners=1.5mm, anchor=south west, inner sep=2.5mm, align=left, font=\fontsize{16}{20}\selectfont] at (0.04,0.04) {
             \textcolor{DeepTeal}{\rule[0.6mm]{5mm}{1.6pt}} \textbf{AP: 0.893}\\
-            \textcolor{TextMuted}{\rule[0.6mm]{5mm}{0.9pt}} Prev: 0.495
+            \textcolor{TextMuted}{\rule[0.6mm]{1.3mm}{0.9pt}\hspace{0.45mm}\rule[0.6mm]{1.3mm}{0.9pt}\hspace{0.45mm}\rule[0.6mm]{1.3mm}{0.9pt}} Prev: 0.495
           };
         \end{scope}
       \end{tikzpicture}
@@ -326,7 +326,7 @@
     \end{center}
   \end{tcolorbox}
 
-  \vspace{24mm}
+  \vspace{14.5mm}
 
   % --- COL 2, CARD 2: CALIBRATION & CONFUSION MATRIX ---
   \begin{tcolorbox}[postercard, title={5. Calibration \& Classification Matrix}]
@@ -359,7 +359,7 @@
           \node[font=\bfseries\fontsize{17}{20}\selectfont, rotate=90] at (-0.20,0.5) {Observed Proportion};
           \node[draw=CardBorder, fill=white, rounded corners=1.5mm, anchor=north west, inner sep=2.5mm, align=left, font=\fontsize{16}{20}\selectfont] at (0.04,0.96) {
             \textcolor{DeepTeal}{\rule[0.6mm]{5mm}{1.6pt}} \textbf{Nested OOF}\\
-            \textcolor{GoldAccent}{\rule[0.6mm]{5mm}{1.4pt}} Ideal ($y=x$)
+            \textcolor{GoldAccent}{\rule[0.6mm]{1.3mm}{1.4pt}\hspace{0.45mm}\rule[0.6mm]{1.3mm}{1.4pt}\hspace{0.45mm}\rule[0.6mm]{1.3mm}{1.4pt}} Ideal ($y=x$)
           };
         \end{scope}
       \end{tikzpicture}
@@ -376,15 +376,15 @@
         \draw[DeepTeal, line width=1.3pt] (45mm,0) -- (45mm,82mm);
         \draw[DeepTeal, line width=1.3pt] (0,41mm) -- (90mm,41mm);
 
-        \node[text=white, align=center] at (22.5mm,61.5mm) {\bfseries\fontsize{33}{36}\selectfont 140\\[2mm]\fontsize{14}{17}\selectfont True Neg (87.0\%)};
-        \node[text=TextDark, align=center] at (67.5mm,61.5mm) {\bfseries\fontsize{33}{36}\selectfont 21\\[2mm]\fontsize{14}{17}\selectfont False Pos (13.0\%)};
-        \node[text=TextDark, align=center] at (22.5mm,20.5mm) {\bfseries\fontsize{33}{36}\selectfont 36\\[2mm]\fontsize{14}{17}\selectfont False Neg (22.8\%)};
-        \node[text=white, align=center] at (67.5mm,20.5mm) {\bfseries\fontsize{33}{36}\selectfont 122\\[2mm]\fontsize{14}{17}\selectfont True Pos (77.2\%)};
+        \node[text=white, align=center] at (22.5mm,61.5mm) {\bfseries\fontsize{33}{36}\selectfont 140\\[2mm]\fontsize{13.5}{16.5}\selectfont True Neg (87.0\%)};
+        \node[text=TextDark, align=center] at (67.5mm,61.5mm) {\bfseries\fontsize{33}{36}\selectfont 21\\[2mm]\fontsize{13.5}{16.5}\selectfont False Pos (13.0\%)};
+        \node[text=TextDark, align=center] at (22.5mm,20.5mm) {\bfseries\fontsize{33}{36}\selectfont 36\\[2mm]\fontsize{13.5}{16.5}\selectfont False Neg (22.8\%)};
+        \node[text=white, align=center] at (67.5mm,20.5mm) {\bfseries\fontsize{33}{36}\selectfont 122\\[2mm]\fontsize{13.5}{16.5}\selectfont True Pos (77.2\%)};
 
         \node[font=\bfseries\fontsize{16}{19}\selectfont] at (22.5mm,87.5mm) {Pred 0};
         \node[font=\bfseries\fontsize{16}{19}\selectfont] at (67.5mm,87.5mm) {Pred 1};
-        \node[font=\bfseries\fontsize{17}{20}\selectfont, rotate=90] at (-7.5mm,61.5mm) {True 0};
-        \node[font=\bfseries\fontsize{17}{20}\selectfont, rotate=90] at (-7.5mm,20.5mm) {True 1};
+        \node[font=\bfseries\fontsize{15.5}{18}\selectfont, rotate=90] at (-10mm,61.5mm) {True 0};
+        \node[font=\bfseries\fontsize{15.5}{18}\selectfont, rotate=90] at (-10mm,20.5mm) {True 1};
       \end{tikzpicture}
     \end{minipage}
     \vspace{5mm}
@@ -393,7 +393,7 @@
     \end{center}
   \end{tcolorbox}
 
-  \vspace{24mm}
+  \vspace{14.5mm}
 
   % --- COL 2, CARD 3: QUANTITATIVE METRICS TABLE (FULL-WIDTH, ZERO OVERFLOW) ---
   \begin{tcolorbox}[postercard, title={6. Summary of Quantitative Metrics}]
@@ -413,31 +413,31 @@
       Brier Score (Probability Calibration) & \textbf{0.1252} \\
       \bottomrule
     \end{tabular*}
-    \vspace{5mm}
     \vspace{4mm}
     % --- PER-FOLD STABILITY STRIP ---
     \begin{center}
-    \begin{tikzpicture}[x=21mm, y=140mm]
+    \begin{tikzpicture}[x=21mm, y=228mm]
       \fill[TealLight, opacity=0.6] (-0.55,0.8425) rectangle (9.55,0.9370);
-      \draw[GoldAccent, line width=2.2pt] (-0.55,0.8897) -- (9.55,0.8897);
-      \draw[TextMuted, dashed, line width=1.2pt] (-0.55,0.8838) -- (9.55,0.8838);
+      \draw[GoldAccent, line width=2.4pt] (-0.55,0.8897) -- (9.55,0.8897);
+      \draw[TextMuted, dashed, line width=1.4pt] (-0.55,0.8838) -- (9.55,0.8838);
       \foreach \g/\lab in {0.82/0.82,0.86/0.86,0.90/0.90,0.94/0.94} {
         \draw[CardBorder, dashed, line width=0.6pt] (-0.55,\g) -- (9.55,\g);
-        \node[anchor=east, font=\fontsize{13}{15}\selectfont\color{TextMuted}] at (-0.75,\g) {\lab};
+        \node[anchor=east, font=\fontsize{14}{16}\selectfont\color{TextMuted}] at (-0.72,\g) {\lab};
       }
+      \draw[CardBorder, line width=1pt] (-0.55,0.806) -- (9.55,0.806);
       \foreach \i/\v/\c in {
         0/0.9189/DeepTeal, 1/0.8506/DeepTeal, 2/0.9336/DeepTeal, 3/0.8330/DeepTeal, 4/0.9506/DeepTeal,
         5/0.8465/GoldAccent, 6/0.9277/GoldAccent, 7/0.8213/GoldAccent, 8/0.9189/GoldAccent, 9/0.8962/GoldAccent}{
-        \fill[\c] (\i,\v) circle[radius=1.8mm];
-        \fill[white] (\i,\v) circle[radius=0.7mm];
+        \fill[\c] (\i,\v) circle[radius=1.7mm];
+        \fill[white] (\i,\v) circle[radius=0.62mm];
       }
       \foreach \i/\lab in {0/1,1/2,2/3,3/4,4/5,5/6,6/7,7/8,8/9,9/10}{
-        \node[font=\fontsize{13}{15}\selectfont\color{TextMuted}] at (\i,0.806) {\lab};
+        \node[anchor=north, font=\fontsize{14}{16}\selectfont\color{TextMuted}] at (\i,0.800) {\lab};
       }
     \end{tikzpicture}
     \end{center}
     \vspace{1mm}
-    {\captiontext\textbf{Figure 4.} Held-out AUC per fold (1--10), seeds 42/123; band = mean $\pm$ 1 SD, dashed = baseline (0.8838).}
+    {\captiontext\textbf{Figure 3.} Held-out AUC per fold; teal = seed 42, gold = seed 123; band = mean $\pm$ 1 SD, dashed = baseline (0.8838).}
   \end{tcolorbox}
 \end{minipage}%
 \hspace*{18mm}%
@@ -468,8 +468,8 @@
       \fill[GoldAccent, rounded corners=2mm] (0, 7.08) rectangle (0.689, 7.68);
       \node[anchor=west, font=\bfseries\fontsize{18}{20}\selectfont, color=DeepTeal] at (0.689+0.015, 7.36) {0.689};
       % x-axis with ticks
-      \draw[CardBorder, line width=1.1pt] (0,-0.14) -- (0.80,-0.14);
-      \foreach \t in {0.2,0.4,0.6,0.8} {
+      \draw[CardBorder, line width=1.1pt] (0,-0.14) -- (0.78,-0.14);
+      \foreach \t in {0.0,0.2,0.4,0.6} {
         \draw[CardBorder, line width=1.1pt] (\t,-0.14) -- (\t,-0.04);
         \node[anchor=north, font=\fontsize{13}{15}\selectfont\color{TextMuted}] at (\t,-0.18) {\t};
       }
@@ -477,10 +477,10 @@
     \end{tikzpicture}
     \end{center}
     \vspace{2mm}
-    {\captiontext\textbf{Figure 3.} Top 8 standardized feature magnitudes ($|\beta|$) from the final regularized Logistic Regression model.}
+    {\captiontext\textbf{Figure 4.} Top 8 standardized feature magnitudes ($|\beta|$) from the final regularized Logistic Regression model.}
   \end{tcolorbox}
 
-  \vspace{16.5mm}
+  \vspace{21mm}
 
   \begin{tcolorbox}[postercard, title={8. Candidate Models \& Clinical Software}]
     \smallcardtext
@@ -512,7 +512,7 @@
         \node[hot, below=4mm of t1] (t2) {{\bfseries\fontsize{15.5}{19}\selectfont FastAPI Backend}\\[-0.6mm]
           {\fontsize{13}{16}\selectfont \texttt{/api/predict} $\cdot$ \texttt{/api/metrics} $\cdot$ validated payload}};
         \node[tier, below=4mm of t2] (t3) {{\bfseries\fontsize{15.5}{19}\selectfont Locked joblib Pipeline}\\[-0.6mm]
-          {\fontsize{13}{16}\selectfont clip $\rightarrow$ impute $\rightarrow$ scale $\rightarrow$ LR ($C{=}0.1$)}};
+          {\fontsize{13}{16}\selectfont FE $\rightarrow$ clip $\rightarrow$ impute $\rightarrow$ scale $\rightarrow$ LR}};
         \draw[arr] (t1) -- (t2);
         \draw[arr] (t2) -- (t3);
       \end{tikzpicture}\\[1.5mm]
@@ -540,7 +540,7 @@
     \end{tikzpicture}
   \end{tcolorbox}
 
-  \vspace{15mm}
+  \vspace{19.5mm}
 
   % --- COL 3, CARD 3: DISCUSSION, LIMITATIONS & CONCLUSION ---
   \begin{tcolorbox}[postercard, title={9. Discussion, Limitations \& Conclusion}]
