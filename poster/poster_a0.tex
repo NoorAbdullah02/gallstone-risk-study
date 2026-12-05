@@ -561,24 +561,32 @@
   \fill[GoldAccent] ([yshift=124mm]current page.south west) rectangle ([yshift=130mm]current page.south east);
 
   % References (Left/Center — Full Width, Large & Zero Dead Space)
-  \node[text=white, align=left, text width=595mm, anchor=north west]
-    at ([xshift=22mm, yshift=115mm]current page.south west) {
+  % References (9 refs, three columns)
+  \node[text=white, align=left, text width=585mm, anchor=north west]
+    at ([xshift=22mm, yshift=117.5mm]current page.south west) {%
       {\bfseries\fontsize{29}{33}\selectfont\color{GoldLight} REFERENCES \& REPRODUCIBILITY\par}
       \vspace{2.5mm}
       {\color{GoldAccent}\rule{585mm}{0.9mm}}\par
       \vspace{3.5mm}
-      {\fontsize{22}{28}\selectfont\color{white}
-      \begin{minipage}[t]{290mm}
-        \textcolor{GoldAccent}{\textbf{[1]}} Esen, I.\ et al.\ (2024). Early prediction of gallstone disease with ML from bioimpedance and lab data. \emph{Medicine}, 103(8), e37258.\\[3mm]
-        \textcolor{GoldAccent}{\textbf{[2]}} Pedregosa, F.\ et al.\ (2011). Scikit-learn: Machine Learning in Python. \emph{JMLR}, 12, 2825--2830.
+      {\fontsize{18}{22.5}\selectfont\color{white}
+      \begin{minipage}[t]{184mm}
+        \textcolor{GoldAccent}{\textbf{[1]}} Esen, I., et al. (2024). Early prediction of gallstone disease with ML from bioimpedance and laboratory data. \emph{Medicine}, 103(8), e37258.\\[1.8mm]
+        \textcolor{GoldAccent}{\textbf{[2]}} Pedregosa, F., et al. (2011). Scikit-learn: Machine learning in Python. \emph{JMLR}, 12, 2825--2830.\\[2.2mm]
+        \textcolor{GoldAccent}{\textbf{[3]}} Varma, S., \& Simon, R. (2006). Bias in error estimation when using cross-validation for model selection. \emph{BMC Bioinformatics}, 7, 91.
       \end{minipage}\hfill
-      \begin{minipage}[t]{290mm}
-        \textcolor{GoldAccent}{\textbf{[3]}} Varma, S.\ \& Simon, R.\ (2006). Bias in error estimation when using CV for model selection. \emph{BMC Bioinformatics}, 7, 91.\\[3mm]
-        \textcolor{GoldAccent}{\textbf{[4]}} Cawley, G.\ C.\ \& Talbot, N.\ L.\ C.\ (2010). Over-fitting in model selection. \emph{JMLR}, 11, 2079--2107.
+      \begin{minipage}[t]{184mm}
+        \textcolor{GoldAccent}{\textbf{[4]}} Cawley, G. C., \& Talbot, N. L. C. (2010). On over-fitting in model selection and selection bias in performance evaluation. \emph{JMLR}, 11, 2079--2107.\\[1.8mm]
+        \textcolor{GoldAccent}{\textbf{[5]}} Brier, G. W. (1950). Verification of forecasts expressed in terms of probability. \emph{Mon. Weather Rev.}, 78(1), 1--3.\\[2.2mm]
+        \textcolor{GoldAccent}{\textbf{[6]}} Niculescu-Mizil, A., \& Caruana, R. (2005). Predicting good probabilities with supervised learning. \emph{Proc. ICML}, 625--632.
+      \end{minipage}\hfill
+      \begin{minipage}[t]{184mm}
+        \textcolor{GoldAccent}{\textbf{[7]}} Steyerberg, E. W., et al. (2010). Assessing the performance of prediction models: a framework for traditional and novel measures. \emph{Epidemiology}, 21(1), 128--138.\\[1.8mm]
+        \textcolor{GoldAccent}{\textbf{[8]}} Collins, G. S., et al. (2015). TRIPOD: transparent reporting of a multivariable prediction model. \emph{Ann. Intern. Med.}, 162(1), 55--63.\\[2.2mm]
+        \textcolor{GoldAccent}{\textbf{[9]}} Efron, B., \& Tibshirani, R. J. (1993). \emph{An Introduction to the Bootstrap}. Chapman \& Hall.
       \end{minipage}\par}
-      \vspace{5mm}
-      {\fontsize{21}{27}\selectfont\color{GoldLight}
-        \textbf{Data \& Code Availability:} UCI Gallstone dataset ($n=319$, SHA-256 verified) and the full deterministic nested-CV pipeline (seeds 42 \& 123) are released with metrics in \texttt{model/artifacts/}.\\[2.5mm]
+      \vspace{4.5mm}
+      {\fontsize{18.5}{23.5}\selectfont\color{GoldLight}
+        \textbf{Data \& Code Availability:} UCI Gallstone dataset ($n{=}319$, SHA-256 verified) and the full deterministic nested-CV pipeline (seeds 42 \& 123) are released with metrics in \texttt{model/artifacts/}.\\[1.8mm]
         \textbf{Web Application:} \texttt{github.com/NoorAbdullah02/gallstone-risk-study}\quad$\cdot$\quad\textbf{Track:} CS, AI \& Data Science\par}
     };
 
