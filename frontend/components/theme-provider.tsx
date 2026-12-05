@@ -27,16 +27,7 @@ function currentTheme(): Theme {
 
 function subscribe(onChange: () => void) {
   window.addEventListener(THEME_EVENT, onChange);
-  const media = window.matchMedia("(prefers-color-scheme: dark)");
-  // Only follow the OS while the visitor has not chosen a theme explicitly.
-  const onSystem = () => {
-    if (!window.localStorage.getItem(THEME_STORAGE_KEY)) onChange();
-  };
-  media.addEventListener("change", onSystem);
-  return () => {
-    window.removeEventListener(THEME_EVENT, onChange);
-    media.removeEventListener("change", onSystem);
-  };
+  return () => window.removeEventListener(THEME_EVENT, onChange);
 }
 
 function applyTheme(theme: Theme) {
@@ -73,4 +64,4 @@ export function useTheme() {
 }
 
 /** Runs before paint so the saved theme never flashes the wrong palette. */
-export const themeInitScript = `(function(){try{var k="${THEME_STORAGE_KEY}";var t=localStorage.getItem(k);if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.dataset.theme=t;}catch(e){}})();`;
+export const themeInitScript = `(function(){try{var k="${THEME_STORAGE_KEY}";var t=localStorage.getItem(k);if(t!=="light"&&t!=="dark"){t="light";}document.documentElement.dataset.theme=t;}catch(e){}})();`;

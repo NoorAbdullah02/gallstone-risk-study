@@ -45,29 +45,6 @@
   --card-shadow: 0 1px 2px rgb(0 0 0 / 0.45);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-
-    --background: #080b13;
-    --foreground: #e8edf6;
-    --card: #121728;
-    --card-foreground: #e8edf6;
-    --muted: #19202f;
-    --muted-foreground: #8d96a8;
-    --border: #232b3d;
-    --primary: #2dd4bf;
-    --primary-foreground: #04201c;
-    --accent: #a78bfa;
-    --accent-foreground: #1e1b33;
-    --glow-1: #0d9488;
-    --glow-2: #7c3aed;
-    --ring: #2dd4bf;
-
-    --card-shadow: 0 1px 2px rgb(0 0 0 / 0.45);
-  }
-}
-
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
