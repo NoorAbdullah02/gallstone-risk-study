@@ -22,7 +22,9 @@
 \definecolor{TealLight}{RGB}{214,235,230}
 \definecolor{GoldAccent}{RGB}{212,155,39}
 \definecolor{GoldLight}{RGB}{253,246,229}
-\definecolor{CoralAccent}{RGB}{200,90,50}
+\definecolor{RiskLow}{RGB}{22,138,94}
+\definecolor{RiskMod}{RGB}{212,155,39}
+\definecolor{RiskHigh}{RGB}{192,57,43}
 \definecolor{PageBg}{RGB}{236,243,241}
 \definecolor{TextDark}{RGB}{24,34,32}
 \definecolor{TextMuted}{RGB}{72,88,84}
@@ -42,25 +44,25 @@
     colframe=CardBorder,
     colbacktitle=DeepTeal,
     coltitle=white,
-    fonttitle=\bfseries\fontsize{27}{31}\selectfont,
-    boxrule=1.4pt,
+    fonttitle=\bfseries\fontsize{28.5}{33}\selectfont,
+    boxrule=1.5pt,
     arc=4mm,
     outer arc=4mm,
-    toptitle=5mm,
-    bottomtitle=5mm,
-    lefttitle=8mm,
-    righttitle=8mm,
-    top=10mm,
-    bottom=10mm,
-    left=8.5mm,
-    right=8.5mm,
+    toptitle=5.5mm,
+    bottomtitle=5.5mm,
+    lefttitle=8.5mm,
+    righttitle=8.5mm,
+    top=10.5mm,
+    bottom=10.5mm,
+    left=9mm,
+    right=9mm,
     boxsep=0pt,
   }
 }
 
-\newcommand{\cardtext}{\fontsize{24.5}{34.5}\selectfont}
-\newcommand{\smallcardtext}{\fontsize{20.5}{28.5}\selectfont}
-\newcommand{\captiontext}{\fontsize{18}{23.5}\selectfont\color{TextMuted}}
+\newcommand{\cardtext}{\fontsize{25.5}{35.5}\selectfont}
+\newcommand{\smallcardtext}{\fontsize{21.5}{29.5}\selectfont}
+\newcommand{\captiontext}{\fontsize{18.5}{24}\selectfont\color{TextMuted}}
 
 \begin{document}
 \noindent
@@ -88,15 +90,15 @@
         Predicting Gallstone Disease from Clinical and Laboratory Data:\\[2.5mm]
         A Leakage-Aware Machine Learning Evaluation\par}
       \vspace{8mm}
-      {\fontsize{26}{32}\selectfont
+      {\fontsize{26.5}{32}\selectfont
         Sheikh Noor Abdullah$^{1,*}$ \quad\textbullet\quad Mabsurah Ahad Roja$^{1}$\par}
       \vspace{4mm}
-      {\fontsize{18.5}{24.5}\selectfont\color{white!90}
+      {\fontsize{19}{25}\selectfont\color{white!90}
         $^{1}$Department of Information and Communication Engineering (ICE),
         Bangladesh Army University of Engineering \& Technology,\\
         Qadirabad Cantonment, Natore-6431, Bangladesh\par}
       \vspace{3mm}
-      {\fontsize{17.5}{22}\selectfont\color{GoldLight}
+      {\fontsize{18}{22.5}\selectfont\color{GoldLight}
         $^{*}$\texttt{sheikhnoorabdullah02@gmail.com} \quad|\quad
         \texttt{mabsurahahadpuspita@gmail.com} \quad|\quad
         \textbf{Track:} CS, AI \& Data Science\par}
@@ -109,31 +111,31 @@
 \vspace*{168mm}
 \noindent\hspace*{20mm}%
 \begin{minipage}{801mm}
-  \begin{tcolorbox}[enhanced, colback=white, colframe=GoldAccent, boxrule=1.5pt, arc=3.5mm, left=4mm, right=4mm, top=4.5mm, bottom=4.5mm]
+  \begin{tcolorbox}[enhanced, colback=white, colframe=GoldAccent, boxrule=1.6pt, arc=3.5mm, left=4mm, right=4mm, top=5mm, bottom=5mm]
     \begin{minipage}{0.24\linewidth}
       \centering
-      {\bfseries\fontsize{34}{38}\selectfont\color{DeepTeal} 0.8961}\\[1.5mm]
-      {\bfseries\fontsize{16.5}{20}\selectfont\color{TextMuted} Pooled Nested ROC-AUC (Seed 42)}
-    \end{minipage}\hfill\vrule width 1pt height 18mm\hfill%
+      {\bfseries\fontsize{36}{40}\selectfont\color{DeepTeal} 0.8961}\\[1.5mm]
+      {\bfseries\fontsize{17.5}{21}\selectfont\color{TextMuted} Pooled Nested ROC-AUC (Seed 42)}
+    \end{minipage}\hfill\vrule width 1pt height 19mm\hfill%
     \begin{minipage}{0.24\linewidth}
       \centering
-      {\bfseries\fontsize{34}{38}\selectfont\color{DeepTeal} 81.98\%}\\[1.5mm]
-      {\bfseries\fontsize{16.5}{20}\selectfont\color{TextMuted} Mean 10-Fold Accuracy}
-    \end{minipage}\hfill\vrule width 1pt height 18mm\hfill%
+      {\bfseries\fontsize{36}{40}\selectfont\color{DeepTeal} 81.98\%}\\[1.5mm]
+      {\bfseries\fontsize{17.5}{21}\selectfont\color{TextMuted} Mean 10-Fold Accuracy}
+    \end{minipage}\hfill\vrule width 1pt height 19mm\hfill%
     \begin{minipage}{0.24\linewidth}
       \centering
-      {\bfseries\fontsize{34}{38}\selectfont\color{GoldAccent} 10 / 10 Folds}\\[1.5mm]
-      {\bfseries\fontsize{16.5}{20}\selectfont\color{TextMuted} Regularized LR Selected}
-    \end{minipage}\hfill\vrule width 1pt height 18mm\hfill%
+      {\bfseries\fontsize{36}{40}\selectfont\color{GoldAccent} 10 / 10 Folds}\\[1.5mm]
+      {\bfseries\fontsize{17.5}{21}\selectfont\color{TextMuted} Regularized LR Selected}
+    \end{minipage}\hfill\vrule width 1pt height 19mm\hfill%
     \begin{minipage}{0.24\linewidth}
       \centering
-      {\bfseries\fontsize{34}{38}\selectfont\color{DeepTeal} 0.1252}\\[1.5mm]
-      {\bfseries\fontsize{16.5}{20}\selectfont\color{TextMuted} Brier Score (Well-Calibrated)}
+      {\bfseries\fontsize{36}{40}\selectfont\color{DeepTeal} 0.1252}\\[1.5mm]
+      {\bfseries\fontsize{17.5}{21}\selectfont\color{TextMuted} Brier Score (Well-Calibrated)}
     \end{minipage}
   \end{tcolorbox}
 \end{minipage}
 
-\vspace{10mm}
+\vspace{12mm}
 
 % ==============================================================================
 % MAIN 3-COLUMN BODY
@@ -143,10 +145,10 @@
   % --- COL 1, CARD 1: INTRODUCTION ---
   \begin{tcolorbox}[postercard, title={1. Introduction \& Motivation}]
     \cardtext
-    Gallstone disease affects 10--15\% of adults globally and often remains asymptomatic until acute biliary complications occur. Non-invasive risk stratification from routine laboratory and bioimpedance tests can help prioritize high-risk patients for confirmatory ultrasonography.
-    \vspace{5mm}
+    Gallstone disease affects 10--15\% of adults globally and often progresses silently until acute biliary complications arise. Non-invasive risk stratification from routine laboratory and bioimpedance tests can prioritize high-risk patients for confirmatory ultrasonography.
+    \vspace{6mm}
 
-    However, ML pipelines on small clinical datasets ($n < 500$) frequently suffer from \textbf{data leakage}: fitting imputation, outlier clipping, scaling, or feature selection on the \emph{full dataset} before cross-validation inflates reported AUC. We enforce a strictly \textbf{leakage-aware nested CV} framework for honest evaluation.
+    However, ML pipelines on small clinical cohorts ($n < 500$) frequently suffer from \textbf{data leakage}: fitting imputation, outlier clipping, scaling, or feature selection on the \emph{full dataset} before cross-validation inflates AUC. We enforce a strictly \textbf{leakage-aware nested CV} framework for honest evaluation.
   \end{tcolorbox}
 
   \vspace{16mm}
@@ -154,11 +156,11 @@
   % --- COL 1, CARD 2: OBJECTIVES ---
   \begin{tcolorbox}[postercard, title={2. Study Objectives}]
     \cardtext
-    \begin{itemize}[leftmargin=8mm, itemsep=5mm, topsep=2mm]
-      \item[\textcolor{GoldAccent}{\textbullet}] \textbf{Zero Data Leakage:} Fit all preprocessing, quantile clipping, clinical ratios, and selection strictly inside each training fold.
-      \item[\textcolor{GoldAccent}{\textbullet}] \textbf{Honest Benchmarking:} Compare 18 locked configurations across Logistic Regression, RBF-SVM, Random Forest, Extra Trees, and HistGradientBoosting.
+    \begin{itemize}[leftmargin=8mm, itemsep=6mm, topsep=2mm]
+      \item[\textcolor{GoldAccent}{\textbullet}] \textbf{Zero Data Leakage:} Fit all preprocessing, quantile clipping, clinical ratios, and feature selection strictly inside each training fold.
+      \item[\textcolor{GoldAccent}{\textbullet}] \textbf{Honest Benchmarking:} Evaluate 18 locked configurations across Logistic Regression, RBF-SVM, Random Forest, Extra Trees, and HistGradientBoosting.
       \item[\textcolor{GoldAccent}{\textbullet}] \textbf{Biomarker Interpretability:} Quantify the dominant inflammatory, hematologic, and body-composition predictors.
-      \item[\textcolor{GoldAccent}{\textbullet}] \textbf{Deployable Prototype:} Deliver a FastAPI + Next.js web tool with explicit exploratory caveats.
+      \item[\textcolor{GoldAccent}{\textbullet}] \textbf{Deployable Software:} Build an interactive FastAPI + Next.js web application for real-time risk estimation.
     \end{itemize}
   \end{tcolorbox}
 
@@ -167,25 +169,25 @@
   % --- COL 1, CARD 3: METHODOLOGY & PIPELINE ---
   \begin{tcolorbox}[postercard, title={3. Dataset \& Leakage-Aware Pipeline}]
     \cardtext
-    \textbf{Cohort:} UCI Gallstone Dataset ($n = 319$ patients; $158$ positive, $161$ negative; $38$ clinical, bioimpedance, and lab predictors; SHA-256 verified).
-    \vspace{5mm}
+    \textbf{Cohort:} UCI Gallstone Dataset ($n = 319$ patients; $158$ positive, $161$ negative; $38$ demographic, bioimpedance, and lab predictors; SHA-256 verified).
+    \vspace{6mm}
 
     \textbf{Fold-Local Clinical Feature Engineering:} $\text{CRP} \times \text{HGB}$, $\text{Age} \times \text{CRP}$, $\text{CRP}/\text{HGB}$, $\text{AST}/\text{ALT}$, $\text{ECW}/\text{TBW}$, $\text{TC}/\text{HDL}$, $\text{LDL}/\text{HDL}$, and $\log(1+\text{CRP})$.
-    \vspace{7mm}
+    \vspace{8mm}
 
     % Native TikZ Pipeline Diagram
     \begin{center}
     \begin{tikzpicture}[
-      node distance=6.5mm,
-      box/.style={draw=DeepTeal, line width=1.4pt, rounded corners=3mm, fill=PageBg,
-                  text width=224mm, align=center, inner sep=5.5mm, font=\fontsize{18.5}{24}\selectfont},
-      highlight/.style={draw=GoldAccent, line width=1.8pt, rounded corners=3mm, fill=GoldLight,
-                  text width=224mm, align=center, inner sep=5.5mm, font=\bfseries\fontsize{18.5}{24}\selectfont},
-      arr/.style={-{Stealth[length=4.2mm,width=3.2mm]}, line width=1.8pt, color=DeepTeal}
+      node distance=7.5mm,
+      box/.style={draw=DeepTeal, line width=1.5pt, rounded corners=3mm, fill=PageBg,
+                  text width=224mm, align=center, inner sep=6.5mm, font=\fontsize{20}{26}\selectfont},
+      highlight/.style={draw=GoldAccent, line width=2pt, rounded corners=3mm, fill=GoldLight,
+                  text width=224mm, align=center, inner sep=6.5mm, font=\bfseries\fontsize{20}{26}\selectfont},
+      arr/.style={-{Stealth[length=4.5mm,width=3.5mm]}, line width=2pt, color=DeepTeal}
     ]
       \node[box] (n1) {\textbf{Outer Stratified 5-Fold CV}\\(2 Independent Partitions: Seeds 42 \& 123 $\rightarrow$ 10 Held-Out Folds)};
-      \node[highlight, below=of n1] (n2) {Fold-Local Preprocessing (Training Fold Only)\\[1.5mm]
-        \normalfont\fontsize{17}{22}\selectfont Clinical FE $\rightarrow$ Quantile Clip (1\%--99\%) $\rightarrow$ Median Impute $\rightarrow$ StandardScaler};
+      \node[highlight, below=of n1] (n2) {Fold-Local Preprocessing (Training Fold Only)\\[2mm]
+        \normalfont\fontsize{18.5}{24}\selectfont Clinical FE $\rightarrow$ Quantile Clip (1\%--99\%) $\rightarrow$ Median Impute $\rightarrow$ StandardScaler};
       \node[box, below=of n2] (n3) {\textbf{Inner 3-Fold Selection (ROC-AUC)}\\18 Candidates: LR, RBF-SVM, RF, Extra Trees, HGB};
       \node[box, below=of n3] (n4) {\textbf{Held-Out Outer Evaluation}\\AUC, Accuracy, F1, MCC, Brier Score \& Calibration};
       \draw[arr] (n1) -- (n2);
@@ -193,8 +195,8 @@
       \draw[arr] (n3) -- (n4);
     \end{tikzpicture}
     \end{center}
-    \vspace{3mm}
-    \smallcardtext\textbf{Tech Stack:} Python 3.12, Scikit-learn, Joblib, FastAPI, Next.js 16 (TypeScript).
+    \vspace{4mm}
+    \smallcardtext\textbf{Stack:} Python 3.12, Scikit-learn, Joblib, FastAPI, Next.js 16 (TypeScript).
   \end{tcolorbox}
 \end{minipage}%
 \hspace*{18mm}%
@@ -203,82 +205,71 @@
   \begin{tcolorbox}[postercard, title={4. Nested-CV Discrimination Results}]
     \cardtext
     In \textbf{10/10 outer folds}, \textbf{Regularized Logistic Regression ($C=0.1$ + Clinical FE)} outperformed all tree ensembles and SVMs---confirming that regularized linear models generalize best at $n=319$.
-    \vspace{6mm}
+    \vspace{7mm}
 
     % --- NATIVE TIKZ ROC & PR VECTOR CHARTS ---
     \begin{minipage}[t]{0.48\linewidth}
       \centering
-      {\bfseries\fontsize{18}{21}\selectfont\color{DeepTeal} ROC Curve (Seed 42)}\\[3mm]
+      {\bfseries\fontsize{19.5}{23}\selectfont\color{DeepTeal} ROC Curve (Seed 42)}\\[3.5mm]
       \begin{tikzpicture}[scale=1.0]
-        \begin{scope}[x=86mm, y=82mm]
-          % Grid
+        \begin{scope}[x=86mm, y=86mm]
           \foreach \g in {0.2,0.4,0.6,0.8,1.0} {
-            \draw[CardBorder, dashed, line width=0.6pt] (0,\g) -- (1,\g);
-            \draw[CardBorder, dashed, line width=0.6pt] (\g,0) -- (\g,1);
-            \node[anchor=east, font=\fontsize{13}{15}\selectfont\color{TextMuted}] at (-0.02,\g) {\g};
-            \node[anchor=north, font=\fontsize{13}{15}\selectfont\color{TextMuted}] at (\g,-0.02) {\g};
+            \draw[CardBorder, dashed, line width=0.7pt] (0,\g) -- (1,\g);
+            \draw[CardBorder, dashed, line width=0.7pt] (\g,0) -- (\g,1);
+            \node[anchor=east, font=\fontsize{14}{16}\selectfont\color{TextMuted}] at (-0.02,\g) {\g};
+            \node[anchor=north, font=\fontsize{14}{16}\selectfont\color{TextMuted}] at (\g,-0.02) {\g};
           }
-          \node[anchor=north east, font=\fontsize{13}{15}\selectfont\color{TextMuted}] at (-0.02,-0.02) {0.0};
-          % Chance diagonal
-          \draw[TextMuted, dashed, line width=1pt] (0,0) -- (1,1);
-          % Shaded AUC under Nested curve
+          \node[anchor=north east, font=\fontsize{14}{16}\selectfont\color{TextMuted}] at (-0.02,-0.02) {0.0};
+          \draw[TextMuted, dashed, line width=1.1pt] (0,0) -- (1,1);
           \fill[TealLight, opacity=0.55] (0,0) --
             (0.000,0.000) (0.000,0.006) (0.006,0.006) (0.012,0.348) (0.012,0.462) (0.019,0.462) (0.025,0.519) (0.025,0.563) (0.031,0.563) (0.037,0.671) (0.037,0.677) (0.043,0.677) (0.050,0.696) (0.050,0.703) (0.068,0.703) (0.081,0.709) (0.081,0.747) (0.106,0.759) (0.112,0.759) (0.112,0.766) (0.124,0.772) (0.130,0.772) (0.130,0.778) (0.137,0.785) (0.186,0.785) (0.186,0.810) (0.193,0.823) (0.205,0.823) (0.205,0.829) (0.242,0.835) (0.261,0.835) (0.304,0.842) (0.304,0.848) (0.311,0.848) (0.317,0.854) (0.317,0.861) (0.323,0.861) (0.335,0.873) (0.335,0.880) (0.348,0.880) (0.354,0.886) (0.354,0.899) (0.366,0.899) (0.373,0.905) (0.373,0.911) (0.385,0.924) (0.410,0.924) (0.410,0.937) (0.422,0.949) (0.460,0.949) (0.460,0.956) (0.534,0.962) (0.547,0.962) (0.547,0.968) (0.615,0.975) (0.640,0.975) (0.640,0.981) (0.758,0.987) (0.981,0.987) (1.000,1.000)
             -- (1,0) -- cycle;
-          % Baseline LR curve (Gold)
-          \draw[GoldAccent, line width=2.2pt] plot coordinates {
+          \draw[GoldAccent, line width=2.4pt] plot coordinates {
             (0.000,0.000) (0.006,0.000) (0.006,0.405) (0.012,0.437) (0.019,0.437) (0.025,0.487) (0.025,0.570) (0.031,0.576) (0.037,0.576) (0.050,0.601) (0.050,0.614) (0.056,0.627) (0.068,0.627) (0.081,0.665) (0.081,0.671) (0.087,0.684) (0.118,0.684) (0.124,0.709) (0.124,0.715) (0.130,0.728) (0.137,0.728) (0.143,0.734) (0.143,0.747) (0.149,0.753) (0.180,0.753) (0.193,0.772) (0.193,0.791) (0.230,0.804) (0.236,0.804) (0.248,0.810) (0.248,0.816) (0.255,0.829) (0.261,0.829) (0.292,0.835) (0.292,0.842) (0.311,0.854) (0.335,0.854) (0.354,0.861) (0.354,0.867) (0.360,0.873) (0.366,0.873) (0.379,0.880) (0.379,0.892) (0.410,0.899) (0.416,0.899) (0.460,0.905) (0.460,0.911) (0.478,0.924) (0.516,0.924) (0.522,0.930) (0.522,0.943) (0.627,0.949) (0.640,0.949) (0.807,0.962) (0.807,0.968) (0.863,0.975) (0.938,0.975) (0.944,0.981) (0.944,0.987) (1.000,1.000)
           };
-          % Nested LR curve (DeepTeal)
-          \draw[DeepTeal, line width=2.8pt] plot coordinates {
+          \draw[DeepTeal, line width=3pt] plot coordinates {
             (0.000,0.000) (0.000,0.006) (0.006,0.006) (0.012,0.348) (0.012,0.462) (0.019,0.462) (0.025,0.519) (0.025,0.563) (0.031,0.563) (0.037,0.671) (0.037,0.677) (0.043,0.677) (0.050,0.696) (0.050,0.703) (0.068,0.703) (0.081,0.709) (0.081,0.747) (0.106,0.759) (0.112,0.759) (0.112,0.766) (0.124,0.772) (0.130,0.772) (0.130,0.778) (0.137,0.785) (0.186,0.785) (0.186,0.810) (0.193,0.823) (0.205,0.823) (0.205,0.829) (0.242,0.835) (0.261,0.835) (0.304,0.842) (0.304,0.848) (0.311,0.848) (0.317,0.854) (0.317,0.861) (0.323,0.861) (0.335,0.873) (0.335,0.880) (0.348,0.880) (0.354,0.886) (0.354,0.899) (0.366,0.899) (0.373,0.905) (0.373,0.911) (0.385,0.924) (0.410,0.924) (0.410,0.937) (0.422,0.949) (0.460,0.949) (0.460,0.956) (0.534,0.962) (0.547,0.962) (0.547,0.968) (0.615,0.975) (0.640,0.975) (0.640,0.981) (0.758,0.987) (0.981,0.987) (1.000,1.000)
           };
-          % Axes box
-          \draw[DeepTeal, line width=1.4pt] (0,0) rectangle (1,1);
-          \node[font=\bfseries\fontsize{14}{16}\selectfont] at (0.5,-0.14) {False Positive Rate};
-          \node[font=\bfseries\fontsize{14}{16}\selectfont, rotate=90] at (-0.17,0.5) {True Positive Rate};
-          % Legend
-          \node[draw=CardBorder, fill=white, rounded corners=1.5mm, anchor=south east, inner sep=2.5mm, align=left, font=\fontsize{12.5}{16}\selectfont] at (0.97,0.04) {
-            \textcolor{DeepTeal}{\rule[0.6mm]{5mm}{1.4pt}} \textbf{Nested: 0.896}\\
-            \textcolor{GoldAccent}{\rule[0.6mm]{5mm}{1.4pt}} Base LR: 0.870
+          \draw[DeepTeal, line width=1.5pt] (0,0) rectangle (1,1);
+          \node[font=\bfseries\fontsize{15.5}{18}\selectfont] at (0.5,-0.14) {False Positive Rate};
+          \node[font=\bfseries\fontsize{15.5}{18}\selectfont, rotate=90] at (-0.18,0.5) {True Positive Rate};
+          \node[draw=CardBorder, fill=white, rounded corners=1.5mm, anchor=south east, inner sep=2.5mm, align=left, font=\fontsize{13.5}{17}\selectfont] at (0.97,0.04) {
+            \textcolor{DeepTeal}{\rule[0.6mm]{5mm}{1.6pt}} \textbf{Nested: 0.896}\\
+            \textcolor{GoldAccent}{\rule[0.6mm]{5mm}{1.6pt}} Base LR: 0.870
           };
         \end{scope}
       \end{tikzpicture}
     \end{minipage}\hfill
     \begin{minipage}[t]{0.48\linewidth}
       \centering
-      {\bfseries\fontsize{18}{21}\selectfont\color{DeepTeal} Precision--Recall (Seed 42)}\\[3mm]
+      {\bfseries\fontsize{19.5}{23}\selectfont\color{DeepTeal} Precision--Recall (Seed 42)}\\[3.5mm]
       \begin{tikzpicture}[scale=1.0]
-        \begin{scope}[x=86mm, y=82mm]
-          % Grid
+        \begin{scope}[x=86mm, y=86mm]
           \foreach \g in {0.2,0.4,0.6,0.8,1.0} {
-            \draw[CardBorder, dashed, line width=0.6pt] (0,\g) -- (1,\g);
-            \draw[CardBorder, dashed, line width=0.6pt] (\g,0) -- (\g,1);
-            \node[anchor=east, font=\fontsize{13}{15}\selectfont\color{TextMuted}] at (-0.02,\g) {\g};
-            \node[anchor=north, font=\fontsize{13}{15}\selectfont\color{TextMuted}] at (\g,-0.02) {\g};
+            \draw[CardBorder, dashed, line width=0.7pt] (0,\g) -- (1,\g);
+            \draw[CardBorder, dashed, line width=0.7pt] (\g,0) -- (\g,1);
+            \node[anchor=east, font=\fontsize{14}{16}\selectfont\color{TextMuted}] at (-0.02,\g) {\g};
+            \node[anchor=north, font=\fontsize{14}{16}\selectfont\color{TextMuted}] at (\g,-0.02) {\g};
           }
-          \node[anchor=north east, font=\fontsize{13}{15}\selectfont\color{TextMuted}] at (-0.02,-0.02) {0.0};
-          % Baseline prevalence 0.495
-          \draw[TextMuted, dashed, line width=1pt] (0,0.495) -- (1,0.495);
-          % Shaded PR area
+          \node[anchor=north east, font=\fontsize{14}{16}\selectfont\color{TextMuted}] at (-0.02,-0.02) {0.0};
+          \draw[TextMuted, dashed, line width=1.1pt] (0,0.495) -- (1,0.495);
           \fill[TealLight, opacity=0.55] (1,0) --
             (1.000,0.495) (0.987,0.497) (0.987,0.505) (0.987,0.515) (0.987,0.523) (0.987,0.534) (0.987,0.544) (0.987,0.553) (0.981,0.562) (0.981,0.572) (0.981,0.585) (0.981,0.596) (0.975,0.604) (0.968,0.614) (0.968,0.627) (0.962,0.639) (0.956,0.648) (0.956,0.662) (0.949,0.676) (0.943,0.687) (0.924,0.692) (0.911,0.699) (0.899,0.706) (0.880,0.713) (0.873,0.726) (0.848,0.728) (0.842,0.743) (0.835,0.759) (0.829,0.780) (0.823,0.798) (0.804,0.809) (0.785,0.816) (0.785,0.849) (0.766,0.858) (0.753,0.875) (0.741,0.900) (0.709,0.896) (0.703,0.933) (0.677,0.939) (0.658,0.954) (0.620,0.951) (0.589,0.949) (0.557,0.957) (0.525,0.954) (0.500,0.963) (0.462,0.961) (0.437,0.972) (0.399,0.969) (0.367,0.967) (0.342,0.982) (0.304,0.980) (0.272,0.977) (0.234,0.974) (0.203,0.970) (0.171,0.964) (0.133,0.955) (0.101,0.941) (0.063,0.909) (0.032,0.833) (0.000,1.000)
             -- (0,0) -- cycle;
-          % PR curve (DeepTeal)
-          \draw[DeepTeal, line width=2.8pt] plot coordinates {
+          \draw[DeepTeal, line width=3pt] plot coordinates {
             (1.000,0.495) (0.987,0.497) (0.987,0.505) (0.987,0.515) (0.987,0.523) (0.987,0.534) (0.987,0.544) (0.987,0.553) (0.981,0.562) (0.981,0.572) (0.981,0.585) (0.981,0.596) (0.975,0.604) (0.968,0.614) (0.968,0.627) (0.962,0.639) (0.956,0.648) (0.956,0.662) (0.949,0.676) (0.943,0.687) (0.924,0.692) (0.911,0.699) (0.899,0.706) (0.880,0.713) (0.873,0.726) (0.848,0.728) (0.842,0.743) (0.835,0.759) (0.829,0.780) (0.823,0.798) (0.804,0.809) (0.785,0.816) (0.785,0.849) (0.766,0.858) (0.753,0.875) (0.741,0.900) (0.709,0.896) (0.703,0.933) (0.677,0.939) (0.658,0.954) (0.620,0.951) (0.589,0.949) (0.557,0.957) (0.525,0.954) (0.500,0.963) (0.462,0.961) (0.437,0.972) (0.399,0.969) (0.367,0.967) (0.342,0.982) (0.304,0.980) (0.272,0.977) (0.234,0.974) (0.203,0.970) (0.171,0.964) (0.133,0.955) (0.101,0.941) (0.063,0.909) (0.032,0.833) (0.000,1.000)
           };
-          \draw[DeepTeal, line width=1.4pt] (0,0) rectangle (1,1);
-          \node[font=\bfseries\fontsize{14}{16}\selectfont] at (0.5,-0.14) {Recall};
-          \node[font=\bfseries\fontsize{14}{16}\selectfont, rotate=90] at (-0.17,0.5) {Precision};
-          \node[draw=CardBorder, fill=white, rounded corners=1.5mm, anchor=south west, inner sep=2.5mm, align=left, font=\fontsize{12.5}{16}\selectfont] at (0.04,0.04) {
-            \textcolor{DeepTeal}{\rule[0.6mm]{5mm}{1.4pt}} \textbf{AP: 0.893}\\
-            \textcolor{TextMuted}{\rule[0.6mm]{5mm}{0.8pt}} Prev: 0.495
+          \draw[DeepTeal, line width=1.5pt] (0,0) rectangle (1,1);
+          \node[font=\bfseries\fontsize{15.5}{18}\selectfont] at (0.5,-0.14) {Recall};
+          \node[font=\bfseries\fontsize{15.5}{18}\selectfont, rotate=90] at (-0.18,0.5) {Precision};
+          \node[draw=CardBorder, fill=white, rounded corners=1.5mm, anchor=south west, inner sep=2.5mm, align=left, font=\fontsize{13.5}{17}\selectfont] at (0.04,0.04) {
+            \textcolor{DeepTeal}{\rule[0.6mm]{5mm}{1.6pt}} \textbf{AP: 0.893}\\
+            \textcolor{TextMuted}{\rule[0.6mm]{5mm}{0.9pt}} Prev: 0.495
           };
         \end{scope}
       \end{tikzpicture}
     \end{minipage}
-    \vspace{4mm}
+    \vspace{5mm}
     \begin{center}
       {\captiontext\textbf{Figure 1.} Held-out nested OOF ROC (AUC = 0.896 vs.\ baseline 0.870) and Precision--Recall (AP = 0.893) curves.}
     \end{center}
@@ -290,64 +281,62 @@
   \begin{tcolorbox}[postercard, title={5. Calibration \& Classification Matrix}]
     \cardtext
     Predicted probabilities track observed disease proportions closely (\textbf{Brier = 0.1252}), supporting reliable Low ($<0.3$), Moderate ($0.3\text{--}0.6$), and High ($\ge 0.6$) risk tiers.
-    \vspace{6mm}
+    \vspace{7mm}
 
     \begin{minipage}[t]{0.48\linewidth}
       \centering
-      {\bfseries\fontsize{18}{21}\selectfont\color{DeepTeal} Reliability Diagram}\\[3mm]
+      {\bfseries\fontsize{19.5}{23}\selectfont\color{DeepTeal} Reliability Diagram}\\[3.5mm]
       \begin{tikzpicture}[scale=1.0]
-        \begin{scope}[x=86mm, y=80mm]
+        \begin{scope}[x=86mm, y=84mm]
           \foreach \g in {0.2,0.4,0.6,0.8,1.0} {
-            \draw[CardBorder, dashed, line width=0.6pt] (0,\g) -- (1,\g);
-            \draw[CardBorder, dashed, line width=0.6pt] (\g,0) -- (\g,1);
-            \node[anchor=east, font=\fontsize{13}{15}\selectfont\color{TextMuted}] at (-0.02,\g) {\g};
-            \node[anchor=north, font=\fontsize{13}{15}\selectfont\color{TextMuted}] at (\g,-0.02) {\g};
+            \draw[CardBorder, dashed, line width=0.7pt] (0,\g) -- (1,\g);
+            \draw[CardBorder, dashed, line width=0.7pt] (\g,0) -- (\g,1);
+            \node[anchor=east, font=\fontsize{14}{16}\selectfont\color{TextMuted}] at (-0.02,\g) {\g};
+            \node[anchor=north, font=\fontsize{14}{16}\selectfont\color{TextMuted}] at (\g,-0.02) {\g};
           }
-          \node[anchor=north east, font=\fontsize{13}{15}\selectfont\color{TextMuted}] at (-0.02,-0.02) {0.0};
-          % Ideal diagonal
-          \draw[GoldAccent, dashed, line width=2pt] (0,0) -- (1,1);
-          % Calibration curve
-          \draw[DeepTeal, line width=2.6pt] plot coordinates {
+          \node[anchor=north east, font=\fontsize{14}{16}\selectfont\color{TextMuted}] at (-0.02,-0.02) {0.0};
+          \draw[GoldAccent, dashed, line width=2.2pt] (0,0) -- (1,1);
+          \draw[DeepTeal, line width=2.8pt] plot coordinates {
             (0.027,0.065) (0.111,0.089) (0.243,0.391) (0.408,0.289) (0.693,0.717) (0.957,0.933) (0.998,0.978)
           };
           \foreach \px/\py in {0.027/0.065, 0.111/0.089, 0.243/0.391, 0.408/0.289, 0.693/0.717, 0.957/0.933, 0.998/0.978} {
-            \fill[DeepTeal] (\px,\py) circle[radius=2.2mm];
-            \fill[white] (\px,\py) circle[radius=0.9mm];
+            \fill[DeepTeal] (\px,\py) circle[radius=2.4mm];
+            \fill[white] (\px,\py) circle[radius=1.0mm];
           }
-          \draw[DeepTeal, line width=1.4pt] (0,0) rectangle (1,1);
-          \node[font=\bfseries\fontsize{14}{16}\selectfont] at (0.5,-0.14) {Mean Predicted Prob.};
-          \node[font=\bfseries\fontsize{14}{16}\selectfont, rotate=90] at (-0.17,0.5) {Observed Proportion};
-          \node[draw=CardBorder, fill=white, rounded corners=1.5mm, anchor=north west, inner sep=2.5mm, align=left, font=\fontsize{12.5}{16}\selectfont] at (0.04,0.96) {
-            \textcolor{DeepTeal}{\rule[0.6mm]{5mm}{1.4pt}} \textbf{Nested OOF}\\
-            \textcolor{GoldAccent}{\rule[0.6mm]{5mm}{1.2pt}} Ideal ($y=x$)
+          \draw[DeepTeal, line width=1.5pt] (0,0) rectangle (1,1);
+          \node[font=\bfseries\fontsize{15.5}{18}\selectfont] at (0.5,-0.14) {Mean Predicted Prob.};
+          \node[font=\bfseries\fontsize{15.5}{18}\selectfont, rotate=90] at (-0.18,0.5) {Observed Proportion};
+          \node[draw=CardBorder, fill=white, rounded corners=1.5mm, anchor=north west, inner sep=2.5mm, align=left, font=\fontsize{13.5}{17}\selectfont] at (0.04,0.96) {
+            \textcolor{DeepTeal}{\rule[0.6mm]{5mm}{1.6pt}} \textbf{Nested OOF}\\
+            \textcolor{GoldAccent}{\rule[0.6mm]{5mm}{1.4pt}} Ideal ($y=x$)
           };
         \end{scope}
       \end{tikzpicture}
     \end{minipage}\hfill
     \begin{minipage}[t]{0.48\linewidth}
       \centering
-      {\bfseries\fontsize{18}{21}\selectfont\color{DeepTeal} Confusion Matrix ($n=319$)}\\[3mm]
+      {\bfseries\fontsize{19.5}{23}\selectfont\color{DeepTeal} Confusion Matrix ($n=319$)}\\[3.5mm]
       \begin{tikzpicture}[scale=1.0]
-        \fill[MatrixHigh] (0,36mm) rectangle (44mm,72mm);
-        \fill[MatrixLow]  (44mm,36mm) rectangle (88mm,72mm);
-        \fill[MatrixLow]  (0,0) rectangle (44mm,36mm);
-        \fill[TealMid]    (44mm,0) rectangle (88mm,36mm);
-        \draw[DeepTeal, line width=1.5pt] (0,0) rectangle (88mm,72mm);
-        \draw[DeepTeal, line width=1.2pt] (44mm,0) -- (44mm,72mm);
-        \draw[DeepTeal, line width=1.2pt] (0,36mm) -- (88mm,36mm);
+        \fill[MatrixHigh] (0,41mm) rectangle (45mm,82mm);
+        \fill[MatrixLow]  (45mm,41mm) rectangle (90mm,82mm);
+        \fill[MatrixLow]  (0,0) rectangle (45mm,41mm);
+        \fill[TealMid]    (45mm,0) rectangle (90mm,41mm);
+        \draw[DeepTeal, line width=1.6pt] (0,0) rectangle (90mm,82mm);
+        \draw[DeepTeal, line width=1.3pt] (45mm,0) -- (45mm,82mm);
+        \draw[DeepTeal, line width=1.3pt] (0,41mm) -- (90mm,41mm);
 
-        \node[text=white, align=center] at (22mm,54mm) {\bfseries\fontsize{30}{33}\selectfont 140\\[1.5mm]\fontsize{15}{18}\selectfont True Neg (87.0\%)};
-        \node[text=TextDark, align=center] at (66mm,54mm) {\bfseries\fontsize{30}{33}\selectfont 21\\[1.5mm]\fontsize{15}{18}\selectfont False Pos};
-        \node[text=TextDark, align=center] at (22mm,18mm) {\bfseries\fontsize{30}{33}\selectfont 36\\[1.5mm]\fontsize{15}{18}\selectfont False Neg};
-        \node[text=white, align=center] at (66mm,18mm) {\bfseries\fontsize{30}{33}\selectfont 122\\[1.5mm]\fontsize{15}{18}\selectfont True Pos (77.2\%)};
+        \node[text=white, align=center] at (22.5mm,61.5mm) {\bfseries\fontsize{33}{36}\selectfont 140\\[2mm]\fontsize{16}{19}\selectfont True Neg (87.0\%)};
+        \node[text=TextDark, align=center] at (67.5mm,61.5mm) {\bfseries\fontsize{33}{36}\selectfont 21\\[2mm]\fontsize{16}{19}\selectfont False Pos};
+        \node[text=TextDark, align=center] at (22.5mm,20.5mm) {\bfseries\fontsize{33}{36}\selectfont 36\\[2mm]\fontsize{16}{19}\selectfont False Neg};
+        \node[text=white, align=center] at (67.5mm,20.5mm) {\bfseries\fontsize{33}{36}\selectfont 122\\[2mm]\fontsize{16}{19}\selectfont True Pos (77.2\%)};
 
-        \node[font=\bfseries\fontsize{15}{18}\selectfont] at (22mm,77mm) {Pred 0};
-        \node[font=\bfseries\fontsize{15}{18}\selectfont] at (66mm,77mm) {Pred 1};
-        \node[font=\bfseries\fontsize{15}{18}\selectfont, rotate=90] at (-7mm,54mm) {True 0};
-        \node[font=\bfseries\fontsize{15}{18}\selectfont, rotate=90] at (-7mm,18mm) {True 1};
+        \node[font=\bfseries\fontsize{16}{19}\selectfont] at (22.5mm,87.5mm) {Pred 0};
+        \node[font=\bfseries\fontsize{16}{19}\selectfont] at (67.5mm,87.5mm) {Pred 1};
+        \node[font=\bfseries\fontsize{16}{19}\selectfont, rotate=90] at (-7.5mm,61.5mm) {True 0};
+        \node[font=\bfseries\fontsize{16}{19}\selectfont, rotate=90] at (-7.5mm,20.5mm) {True 1};
       \end{tikzpicture}
     \end{minipage}
-    \vspace{4mm}
+    \vspace{5mm}
     \begin{center}
       {\captiontext\textbf{Figure 2.} Calibration curve (left) and pooled nested OOF confusion matrix at threshold 0.50 (right, Seed 42).}
     \end{center}
@@ -355,24 +344,24 @@
 
   \vspace{16mm}
 
-  % --- COL 2, CARD 3: QUANTITATIVE METRICS TABLE ---
+  % --- COL 2, CARD 3: QUANTITATIVE METRICS TABLE (FULL-WIDTH, ZERO OVERFLOW) ---
   \begin{tcolorbox}[postercard, title={6. Summary of Quantitative Metrics}]
     \smallcardtext
-    \centering
-    \renewcommand{\arraystretch}{1.35}
-    \begin{tabular}{@{}lc@{}}
+    \renewcommand{\arraystretch}{1.38}
+    \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lc@{}}
       \toprule
-      \textbf{Evaluation Metric (Leakage-Aware Nested CV)} & \textbf{Value} \\
+      \textbf{Leakage-Aware Nested-CV Metric} & \textbf{Value} \\
       \midrule
-      Mean Outer-Fold ROC-AUC (10 folds, Seeds 42 \& 123) & \textbf{0.8897 $\pm$ 0.0473} \\
-      Pooled OOF ROC-AUC (Seed 42 / Seed 123) & \textbf{0.8961} / 0.8856 \\
-      Conditional Bootstrap 95\% CI (AUC, Seed 42) & [0.8606, 0.9296] \\
-      Mean Outer-Fold Accuracy (Threshold 0.50) & \textbf{81.98\%} \\
+      Mean Outer ROC-AUC (10 Folds) & \textbf{0.8897 $\pm$ 0.0473} \\
+      Pooled OOF AUC (Seed 42 / Seed 123) & \textbf{0.8961} / 0.8856 \\
+      95\% Conditional Bootstrap CI (AUC) & [0.8606, 0.9296] \\
+      Mean Outer Accuracy (Thresh 0.50) & \textbf{81.98\%} \\
       Sensitivity (Recall) / Specificity & 77.22\% / \textbf{86.96\%} \\
-      Precision / F1-Score / Balanced Accuracy & 85.31\% / 0.8106 / 82.09\% \\
-      Matthews Correlation Coefficient (MCC) / Brier & 0.6452 / \textbf{0.1252} \\
+      Precision / F1-Score & 85.31\% / \textbf{0.8106} \\
+      Balanced Accuracy / MCC & 82.09\% / 0.6452 \\
+      Brier Score (Probability Calibration) & \textbf{0.1252} \\
       \bottomrule
-    \end{tabular}
+    \end{tabular*}
   \end{tcolorbox}
 \end{minipage}%
 \hspace*{18mm}%
@@ -381,11 +370,10 @@
   \begin{tcolorbox}[postercard, title={7. Top Clinical Predictors ($|\beta|$)}]
     \cardtext
     Standardized Logistic Regression coefficients identify \textbf{Vitamin D}, \textbf{CRP--hemoglobin interactions}, and \textbf{body composition} as dominant predictors:
-    \vspace{5mm}
+    \vspace{6mm}
 
-    % Native TikZ Horizontal Bar Chart (Larger & Richer)
     \begin{center}
-    \begin{tikzpicture}[x=180mm, y=17.5mm]
+    \begin{tikzpicture}[x=176mm, y=19mm]
       \foreach \name/\val/\y in {
         {Vitamin D}/0.689/7,
         {CRP $\times$ HGB}/0.618/6,
@@ -396,49 +384,64 @@
         {ECF / TBW}/0.371/1,
         {AST / ALT Ratio}/0.359/0%
       }{
-        \node[anchor=east, font=\bfseries\fontsize{17.5}{20}\selectfont, color=TextDark] at (-0.02, \y+0.36) {\name};
-        \fill[PageBg, rounded corners=2mm] (0, \y+0.08) rectangle (0.78, \y+0.66);
-        \fill[DeepTeal, rounded corners=2mm] (0, \y+0.08) rectangle (\val, \y+0.66);
-        \node[anchor=west, font=\bfseries\fontsize{17}{19}\selectfont, color=DeepTeal] at (\val+0.015, \y+0.36) {\val};
+        \node[anchor=east, font=\bfseries\fontsize{18.5}{21}\selectfont, color=TextDark] at (-0.02, \y+0.36) {\name};
+        \fill[PageBg, rounded corners=2mm] (0, \y+0.08) rectangle (0.78, \y+0.68);
+        \fill[DeepTeal, rounded corners=2mm] (0, \y+0.08) rectangle (\val, \y+0.68);
+        \node[anchor=west, font=\bfseries\fontsize{18}{20}\selectfont, color=DeepTeal] at (\val+0.015, \y+0.36) {\val};
       }
-      \fill[GoldAccent, rounded corners=2mm] (0, 7.08) rectangle (0.689, 7.66);
-      \node[anchor=west, font=\bfseries\fontsize{17}{19}\selectfont, color=DeepTeal] at (0.689+0.015, 7.36) {0.689};
+      \fill[GoldAccent, rounded corners=2mm] (0, 7.08) rectangle (0.689, 7.68);
+      \node[anchor=west, font=\bfseries\fontsize{18}{20}\selectfont, color=DeepTeal] at (0.689+0.015, 7.36) {0.689};
     \end{tikzpicture}
     \end{center}
-    \vspace{1mm}
+    \vspace{2mm}
     {\captiontext\textbf{Figure 3.} Top 8 standardized feature magnitudes ($|\beta|$) from the final regularized Logistic Regression model.}
   \end{tcolorbox}
 
   \vspace{16mm}
 
-  % --- COL 3, CARD 2: CANDIDATE LEADERBOARD & WEB APP ---
-  \begin{tcolorbox}[postercard, title={8. Candidate Comparison \& Web Prototype}]
+  % --- COL 3, CARD 2: CANDIDATE LEADERBOARD & CLINICAL SOFTWARE ---
+  \begin{tcolorbox}[postercard, title={8. Candidate Models \& Clinical Software}]
     \smallcardtext
-    \centering
-    \renewcommand{\arraystretch}{1.28}
-    \begin{tabular}{@{}llc@{}}
+    \renewcommand{\arraystretch}{1.3}
+    \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llc@{}}
       \toprule
-      \textbf{Family} & \textbf{Configuration (FE, Features, Param)} & \textbf{CV AUC} \\
+      \textbf{Model} & \textbf{Configuration} & \textbf{CV AUC} \\
       \midrule
-      \textbf{LR} & \textbf{Clinical FE = True, All, $C=0.1$} & \textbf{0.8922} \\
-      LR & Clinical FE = True, All, $C=1.0$ & 0.8920 \\
-      LR & Clinical FE = True, $k=22$, $C=1.0$ & 0.8811 \\
-      RBF-SVM & Clinical FE = True, $k=22$, $C=1.0$ & 0.8740 \\
+      \textbf{LR} & \textbf{Clinical FE, All, $C=0.1$} & \textbf{0.8922} \\
+      LR & Clinical FE, All, $C=1.0$ & 0.8920 \\
+      LR & Clinical FE, $k=22$, $C=1.0$ & 0.8811 \\
+      RBF-SVM & Clinical FE, $k=22$, $C=1.0$ & 0.8740 \\
       \bottomrule
-    \end{tabular}
-    \vspace{6mm}
+    \end{tabular*}
+    \vspace{7mm}
+
+    % Software Architecture & Risk Tiers Visual
+    \begin{center}
+    \begin{tikzpicture}[
+      sbox/.style={draw=DeepTeal, line width=1.2pt, rounded corners=2mm, fill=PageBg,
+                   inner sep=3.5mm, align=center, font=\bfseries\fontsize{15.5}{19}\selectfont},
+      sarr/.style={-{Stealth[length=3.5mm,width=2.8mm]}, line width=1.5pt, color=DeepTeal}
+    ]
+      \node[sbox, text width=63mm] (s1) {Next.js 16 UI\\[-0.5mm]\normalfont\fontsize{13.5}{16}\selectfont 38-Feature Form};
+      \node[sbox, text width=63mm, right=7mm of s1, fill=GoldLight, draw=GoldAccent] (s2) {FastAPI Backend\\[-0.5mm]\normalfont\fontsize{13.5}{16}\selectfont \texttt{/api/predict}};
+      \node[sbox, text width=68mm, right=7mm of s2] (s3) {Risk Gauge\\[-0.5mm]\normalfont\fontsize{13.5}{16}\selectfont Low / Mod / High};
+      \draw[sarr] (s1) -- (s2);
+      \draw[sarr] (s2) -- (s3);
+    \end{tikzpicture}
+    \end{center}
+    \vspace{5mm}
 
     \begin{minipage}[c]{0.64\linewidth}
-      \raggedright\cardtext
-      \textbf{Full-Stack Risk Predictor:} Built with \textbf{FastAPI} (\texttt{/api/predict}, \texttt{/api/metrics}) and \textbf{Next.js 16} for real-time risk scoring and interactive diagnostics.\\[2mm]
-      {\smallcardtext\color{TealMid}\texttt{github.com/NoorAbdullah02/}\\ \texttt{gallstone-risk-study}}
+      \raggedright\smallcardtext
+      \textbf{Deployed Software Suite:} Unified Docker service with \textbf{Overview}, \textbf{Results Dashboard} (ROC/PR/Calibration), and \textbf{Interactive Risk Predictor} (Low $<30\%$, Moderate $30\text{--}60\%$, High $\ge 60\%$).\\[2mm]
+      {\fontsize{17}{21}\selectfont\color{TealMid}\texttt{github.com/NoorAbdullah02/gallstone-risk-study}}
     \end{minipage}\hfill
     \begin{minipage}[c]{0.32\linewidth}
       \centering
-      \begin{tcolorbox}[colback=GoldLight, colframe=GoldAccent, boxrule=1.4pt, arc=3mm, left=2.5mm, right=2.5mm, top=2.5mm, bottom=2.5mm]
+      \begin{tcolorbox}[colback=GoldLight, colframe=GoldAccent, boxrule=1.5pt, arc=3mm, left=2.5mm, right=2.5mm, top=2.5mm, bottom=2.5mm]
         \centering
-        \qrcode[height=38mm]{https://github.com/NoorAbdullah02/gallstone-risk-study}\\[2mm]
-        {\bfseries\fontsize{13.5}{16}\selectfont\color{DeepTeal} Scan for Code \& App}
+        \qrcode[height=40mm]{https://github.com/NoorAbdullah02/gallstone-risk-study}\\[2mm]
+        {\bfseries\fontsize{14}{16.5}\selectfont\color{DeepTeal} Scan for Code \& App}
       \end{tcolorbox}
     \end{minipage}
   \end{tcolorbox}
@@ -452,7 +455,7 @@
     \vspace{5mm}
 
     \textbf{Exploratory Caveats:}
-    \begin{itemize}[leftmargin=8mm, itemsep=4mm, topsep=1mm]
+    \begin{itemize}[leftmargin=8mm, itemsep=4.5mm, topsep=1mm]
       \item[\textcolor{GoldAccent}{\textbullet}] 10 nested folds are \emph{not} 10 independent cohorts; this study reuses the same $n=319$ dataset and represents exploratory development evidence.
       \item[\textcolor{GoldAccent}{\textbullet}] Not yet externally validated; clinical diagnostic deployment is unsupported without prospective multi-center testing.
     \end{itemize}
@@ -473,7 +476,7 @@
     at ([xshift=22mm, yshift=90mm]current page.south west) {
       {\bfseries\fontsize{22}{26}\selectfont References\par}
       \vspace{3mm}
-      {\fontsize{14.5}{19.5}\selectfont
+      {\fontsize{15}{20}\selectfont
       \begin{minipage}[t]{295mm}
         \textbullet\ Esen, I.\ et al.\ (2024). Early prediction of gallstone disease with a machine learning-based method from bioimpedance and laboratory data. \emph{Medicine}, 103(8), e37258. (UCI Gallstone Dataset).\\[2mm]
         \textbullet\ Pedregosa, F.\ et al.\ (2011). Scikit-learn: Machine Learning in Python. \emph{JMLR}, 12, 2825--2830.
