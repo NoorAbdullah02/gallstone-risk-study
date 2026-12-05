@@ -44,25 +44,25 @@
     colframe=CardBorder,
     colbacktitle=DeepTeal,
     coltitle=white,
-    fonttitle=\bfseries\fontsize{28.5}{33}\selectfont,
+    fonttitle=\bfseries\fontsize{30}{34}\selectfont,
     boxrule=1.5pt,
     arc=4mm,
     outer arc=4mm,
-    toptitle=5.5mm,
-    bottomtitle=5.5mm,
+    toptitle=6mm,
+    bottomtitle=6mm,
     lefttitle=8.5mm,
     righttitle=8.5mm,
-    top=9mm,
-    bottom=9mm,
+    top=11mm,
+    bottom=11mm,
     left=9mm,
     right=9mm,
     boxsep=0pt,
   }
 }
 
-\newcommand{\cardtext}{\fontsize{25.5}{35.5}\selectfont}
-\newcommand{\smallcardtext}{\fontsize{21.5}{29.5}\selectfont}
-\newcommand{\captiontext}{\fontsize{18.5}{24}\selectfont\color{TextMuted}}
+\newcommand{\cardtext}{\fontsize{27}{37.5}\selectfont}
+\newcommand{\smallcardtext}{\fontsize{23}{31.5}\selectfont}
+\newcommand{\captiontext}{\fontsize{19.5}{25}\selectfont\color{TextMuted}}
 
 \begin{document}
 \noindent
@@ -351,7 +351,7 @@
   % --- COL 2, CARD 3: QUANTITATIVE METRICS TABLE (FULL-WIDTH, ZERO OVERFLOW) ---
   \begin{tcolorbox}[postercard, title={6. Summary of Quantitative Metrics}]
     \smallcardtext
-    \renewcommand{\arraystretch}{1.38}
+    \renewcommand{\arraystretch}{1.52}
     \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lc@{}}
       \toprule
       \textbf{Leakage-Aware Nested-CV Metric} & \textbf{Value} \\
@@ -366,6 +366,10 @@
       Brier Score (Probability Calibration) & \textbf{0.1252} \\
       \bottomrule
     \end{tabular*}
+    \vspace{5mm}
+    \begin{tcolorbox}[colback=GoldLight, colframe=GoldAccent, boxrule=1.2pt, arc=2.5mm, left=5mm, right=5mm, top=4mm, bottom=4mm]
+      \smallcardtext\textbf{Benchmark Finding:} Nested selection outperforms fixed baseline LR (AUC \textbf{0.896} vs.\ 0.870 on Seed 42) while preserving strong calibration.
+    \end{tcolorbox}
   \end{tcolorbox}
 \end{minipage}%
 \hspace*{18mm}%
