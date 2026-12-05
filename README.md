@@ -5,6 +5,10 @@
 Accepted as a Poster Presentation at the 2nd International Student Research Conference (ISRC) 2026
 (Dhaka University Research Society), Submission ID `ISRC-2026-1506`.
 
+- **Source code, data and metrics:** https://github.com/NoorAbdullah02/gallstone-risk-study
+- **Live application:** https://gallstone-risk-study.onrender.com
+- **Poster:** [`poster/poster_a0.tex`](poster/poster_a0.tex) (A0 source), [`poster/ISRC-2026-1506.pdf`](poster/ISRC-2026-1506.pdf) (print copy)
+
 An exploratory, leakage-aware machine learning study on the UCI Gallstone dataset (319 patients, 38
 clinical/laboratory features), with a full-stack demo application: a Python/FastAPI backend serving
 the trained model and study results, and a Next.js dashboard + interactive risk predictor.

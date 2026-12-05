@@ -4,7 +4,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { Activity, LayoutDashboard, Stethoscope } from "lucide-react";
+import { GithubIcon } from "@/components/icons/github";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { REPO_URL } from "@/lib/site";
 
 const links = [
   { href: "/", label: "Overview", icon: Activity },
@@ -45,6 +47,20 @@ export function Navbar() {
             );
             })}
           </nav>
+          <a
+            href={REPO_URL}
+            target="_blank"
+            rel="noreferrer noopener"
+            aria-label="Source code on GitHub"
+            title="Source code on GitHub"
+            className={cn(
+              "inline-flex h-9 w-9 items-center justify-center rounded-xl border border-border bg-card text-muted-foreground",
+              "transition-colors hover:bg-muted hover:text-foreground",
+              "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50"
+            )}
+          >
+            <GithubIcon className="h-4 w-4" />
+          </a>
           <ThemeToggle />
         </div>
       </div>

@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, Dna, FlaskConical, ShieldCheck, TrendingUp } from "lucide-react";
+import { GithubIcon } from "@/components/icons/github";
+import { REPO_URL } from "@/lib/site";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -84,6 +86,11 @@ export default function Home() {
           </Button>
           <Button asChild size="lg" variant="outline">
             <Link href="/predict">Try the Risk Predictor</Link>
+          </Button>
+          <Button asChild size="lg" variant="ghost">
+            <a href={REPO_URL} target="_blank" rel="noreferrer noopener">
+              <GithubIcon className="h-4 w-4" /> GitHub
+            </a>
           </Button>
         </div>
       </motion.div>

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Navbar } from "@/components/navbar";
 import { ThemeProvider, themeInitScript } from "@/components/theme-provider";
+import { POSTER_ID, REPO_LABEL, REPO_URL } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -43,7 +44,21 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Navbar />
           <main className="flex-1">{children}</main>
           <footer className="border-t border-border py-6 text-center text-xs text-muted-foreground">
-            Exploratory research tool &mdash; not validated for clinical deployment.
+            <p>Exploratory research tool &mdash; not validated for clinical deployment.</p>
+            <p className="mt-2 flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+              <a
+                href={REPO_URL}
+                target="_blank"
+                rel="noreferrer noopener"
+                className="font-medium text-foreground/80 underline decoration-border underline-offset-4 transition-colors hover:text-primary"
+              >
+                Source code &amp; data on GitHub
+              </a>
+              <span aria-hidden="true">&middot;</span>
+              <span className="font-mono">{REPO_LABEL}</span>
+              <span aria-hidden="true">&middot;</span>
+              <span>Poster {POSTER_ID}</span>
+            </p>
           </footer>
         </ThemeProvider>
       </body>
