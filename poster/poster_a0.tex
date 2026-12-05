@@ -52,8 +52,8 @@
     bottomtitle=5.5mm,
     lefttitle=8.5mm,
     righttitle=8.5mm,
-    top=10.5mm,
-    bottom=10.5mm,
+    top=9mm,
+    bottom=9mm,
     left=9mm,
     right=9mm,
     boxsep=0pt,
@@ -70,49 +70,49 @@
 % HEADER BANNER (Top-Left: 10-Year Logo, Top-Right: ISRC Logo)
 % ==============================================================================
 \begin{tikzpicture}[remember picture, overlay]
-  \fill[DeepTeal] (current page.north west) rectangle ([yshift=-180mm]current page.north east);
-  \fill[TealMid] ([yshift=-174mm]current page.north west) rectangle ([yshift=-180mm]current page.north east);
-  \fill[GoldAccent] ([yshift=-180mm]current page.north west) rectangle ([yshift=-185.5mm]current page.north east);
+  \fill[DeepTeal] (current page.north west) rectangle ([yshift=-210mm]current page.north east);
+  \fill[TealMid] ([yshift=-203mm]current page.north west) rectangle ([yshift=-210mm]current page.north east);
+  \fill[GoldAccent] ([yshift=-210mm]current page.north west) rectangle ([yshift=-216mm]current page.north east);
 
-  % Top-Left Logo Box (Gold-trimmed)
-  \node[fill=white, draw=GoldAccent, line width=2pt, rounded corners=5mm, inner sep=4mm, minimum width=98mm, minimum height=58mm, anchor=north west]
-    at ([xshift=22mm, yshift=-18mm]current page.north west)
-    {\includegraphics[height=48mm, keepaspectratio]{assets/10-Year_Anniversary_Logo.png}};
+  % Top-Left Logo Box (Gold-trimmed, larger)
+  \node[fill=white, draw=GoldAccent, line width=2.4pt, rounded corners=5mm, inner sep=4mm, minimum width=108mm, minimum height=66mm, anchor=north west]
+    at ([xshift=20mm, yshift=-18mm]current page.north west)
+    {\includegraphics[height=56mm, keepaspectratio]{assets/10-Year_Anniversary_Logo.png}};
 
-  % Top-Right Logo Box (Gold-trimmed)
-  \node[fill=white, draw=GoldAccent, line width=2pt, rounded corners=5mm, inner sep=4mm, minimum width=98mm, minimum height=58mm, anchor=north east]
-    at ([xshift=-22mm, yshift=-18mm]current page.north east)
-    {\includegraphics[height=48mm, keepaspectratio]{assets/ISRC_Conference_Logo.png}};
+  % Top-Right Logo Box (Gold-trimmed, larger)
+  \node[fill=white, draw=GoldAccent, line width=2.4pt, rounded corners=5mm, inner sep=4mm, minimum width=108mm, minimum height=66mm, anchor=north east]
+    at ([xshift=-20mm, yshift=-18mm]current page.north east)
+    {\includegraphics[height=56mm, keepaspectratio]{assets/ISRC_Conference_Logo.png}};
 
-  % Conference Badge + Title + Authors + Affiliation
-  \node[text=white, align=center, text width=565mm, anchor=north]
+  % Conference Badge + Title + Authors + Affiliation (Much Larger & High-Contrast)
+  \node[text=white, align=center, text width=550mm, anchor=north]
     at ([yshift=-12mm]current page.north) {
-      \tcbox[enhanced, colback=TealMid, colframe=GoldAccent, boxrule=1.4pt, arc=3mm, left=8mm, right=8mm, top=2.5mm, bottom=2.5mm, on line]{%
-        {\bfseries\fontsize{17.5}{20}\selectfont\color{GoldLight} 2ND INTERNATIONAL STUDENT RESEARCH CONFERENCE (ISRC 2026) \quad\textbullet\quad UNIVERSITY OF DHAKA}%
-      }\\[6mm]
-      {\bfseries\fontsize{43}{51}\selectfont
+      \tcbox[enhanced, colback=TealMid, colframe=GoldAccent, boxrule=1.6pt, arc=3.5mm, left=9mm, right=9mm, top=3mm, bottom=3mm, on line]{%
+        {\bfseries\fontsize{20.5}{24}\selectfont\color{GoldLight} 2ND INTERNATIONAL STUDENT RESEARCH CONFERENCE (ISRC 2026) \quad\textbullet\quad UNIVERSITY OF DHAKA}%
+      }\\[7mm]
+      {\bfseries\fontsize{47}{55}\selectfont
         Predicting Gallstone Disease from Clinical and Laboratory Data:\\[2mm]
         A Leakage-Aware Machine Learning Evaluation\par}
-      \vspace{7mm}
-      {\bfseries\fontsize{29}{35}\selectfont\color{GoldLight}
+      \vspace{8mm}
+      {\bfseries\fontsize{34}{40}\selectfont\color{GoldLight}
         Sheikh Noor Abdullah$^{1,*}$ \qquad\textbullet\qquad Mabsurah Ahad Roja$^{1}$\par}
-      \vspace{4.5mm}
-      {\fontsize{21.5}{27}\selectfont\color{white}
+      \vspace{5mm}
+      {\fontsize{25}{31}\selectfont\color{white}
         $^{1}$Department of Information and Communication Engineering (ICE),
         Bangladesh Army University of Engineering \& Technology,\\
         Qadirabad Cantonment, Natore-6431, Bangladesh\par}
-      \vspace{4mm}
-      {\fontsize{19.5}{24}\selectfont\color{GoldLight}
+      \vspace{4.5mm}
+      {\bfseries\fontsize{22.5}{27}\selectfont\color{GoldLight}
         $^{*}$\texttt{sheikhnoorabdullah02@gmail.com} \quad|\quad
         \texttt{mabsurahahadpuspita@gmail.com} \quad|\quad
-        \textbf{Track:} CS, AI \& Data Science\par}
+        Track: CS, AI \& Data Science\par}
     };
 \end{tikzpicture}
 
 % ==============================================================================
 % KPI HIGHLIGHT STRIP
 % ==============================================================================
-\vspace*{180mm}
+\vspace*{210mm}
 \noindent\hspace*{20mm}%
 \begin{minipage}{801mm}
   \begin{tcolorbox}[enhanced, colback=white, colframe=GoldAccent, boxrule=1.6pt, arc=3.5mm, left=4mm, right=4mm, top=5mm, bottom=5mm]
@@ -139,7 +139,7 @@
   \end{tcolorbox}
 \end{minipage}
 
-\vspace{12mm}
+\vspace{10mm}
 
 % ==============================================================================
 % MAIN 3-COLUMN BODY
@@ -155,7 +155,7 @@
     However, ML pipelines on small clinical cohorts ($n < 500$) frequently suffer from \textbf{data leakage}: fitting imputation, outlier clipping, scaling, or feature selection on the \emph{full dataset} before cross-validation inflates AUC. We enforce a strictly \textbf{leakage-aware nested CV} framework for honest evaluation.
   \end{tcolorbox}
 
-  \vspace{16mm}
+  \vspace{12mm}
 
   % --- COL 1, CARD 2: OBJECTIVES ---
   \begin{tcolorbox}[postercard, title={2. Study Objectives}]
@@ -168,7 +168,7 @@
     \end{itemize}
   \end{tcolorbox}
 
-  \vspace{16mm}
+  \vspace{12mm}
 
   % --- COL 1, CARD 3: METHODOLOGY & PIPELINE ---
   \begin{tcolorbox}[postercard, title={3. Dataset \& Leakage-Aware Pipeline}]
@@ -279,7 +279,7 @@
     \end{center}
   \end{tcolorbox}
 
-  \vspace{16mm}
+  \vspace{12mm}
 
   % --- COL 2, CARD 2: CALIBRATION & CONFUSION MATRIX ---
   \begin{tcolorbox}[postercard, title={5. Calibration \& Classification Matrix}]
@@ -346,7 +346,7 @@
     \end{center}
   \end{tcolorbox}
 
-  \vspace{16mm}
+  \vspace{12mm}
 
   % --- COL 2, CARD 3: QUANTITATIVE METRICS TABLE (FULL-WIDTH, ZERO OVERFLOW) ---
   \begin{tcolorbox}[postercard, title={6. Summary of Quantitative Metrics}]
@@ -401,7 +401,7 @@
     {\captiontext\textbf{Figure 3.} Top 8 standardized feature magnitudes ($|\beta|$) from the final regularized Logistic Regression model.}
   \end{tcolorbox}
 
-  \vspace{16mm}
+  \vspace{12mm}
 
   % --- COL 3, CARD 2: CANDIDATE LEADERBOARD & CLINICAL SOFTWARE ---
   \begin{tcolorbox}[postercard, title={8. Candidate Models \& Clinical Software}]
@@ -450,7 +450,7 @@
     \end{minipage}
   \end{tcolorbox}
 
-  \vspace{16mm}
+  \vspace{12mm}
 
   % --- COL 3, CARD 3: DISCUSSION, LIMITATIONS & CONCLUSION ---
   \begin{tcolorbox}[postercard, title={9. Discussion, Limitations \& Conclusion}]
@@ -472,37 +472,37 @@
 % FOOTER BANNER (References + Bottom-Right Display Tag & Poster ID)
 % ==============================================================================
 \begin{tikzpicture}[remember picture, overlay]
-  \fill[DeepTeal] (current page.south west) rectangle ([yshift=112mm]current page.south east);
-  \fill[TealMid] ([yshift=106mm]current page.south west) rectangle ([yshift=112mm]current page.south east);
-  \fill[GoldAccent] ([yshift=112mm]current page.south west) rectangle ([yshift=117.5mm]current page.south east);
+  \fill[DeepTeal] (current page.south west) rectangle ([yshift=136mm]current page.south east);
+  \fill[TealMid] ([yshift=130mm]current page.south west) rectangle ([yshift=136mm]current page.south east);
+  \fill[GoldAccent] ([yshift=136mm]current page.south west) rectangle ([yshift=142mm]current page.south east);
 
-  % References (Left/Center — Bigger & Higher Contrast)
-  \node[text=white, align=left, text width=595mm, anchor=north west]
-    at ([xshift=22mm, yshift=102mm]current page.south west) {
-      {\bfseries\fontsize{25}{28}\selectfont\color{GoldLight} REFERENCES\par}
-      \vspace{3.5mm}
-      {\fontsize{18}{24}\selectfont\color{white}
-      \begin{minipage}[t]{288mm}
-        \textbf{[1]} Esen, I.\ et al.\ (2024). Early prediction of gallstone disease with a machine learning-based method from bioimpedance and laboratory data. \emph{Medicine}, 103(8), e37258. (UCI Gallstone Dataset).\\[2.5mm]
+  % References (Left/Center — Large & Ultra-Readable)
+  \node[text=white, align=left, text width=580mm, anchor=north west]
+    at ([xshift=22mm, yshift=124mm]current page.south west) {
+      {\bfseries\fontsize{29}{33}\selectfont\color{GoldLight} REFERENCES\par}
+      \vspace{4mm}
+      {\fontsize{21.5}{27.5}\selectfont\color{white}
+      \begin{minipage}[t]{280mm}
+        \textbf{[1]} Esen, I.\ et al.\ (2024). Early prediction of gallstone disease with a machine learning-based method from bioimpedance and laboratory data. \emph{Medicine}, 103(8), e37258. (UCI Dataset).\\[3mm]
         \textbf{[2]} Pedregosa, F.\ et al.\ (2011). Scikit-learn: Machine Learning in Python. \emph{JMLR}, 12, 2825--2830.
       \end{minipage}\hfill
-      \begin{minipage}[t]{288mm}
-        \textbf{[3]} Varma, S.\ \& Simon, R.\ (2006). Bias in error estimation when using cross-validation for model selection. \emph{BMC Bioinformatics}, 7, 91.\\[2.5mm]
-        \textbf{[4]} Cawley, G.\ C.\ \& Talbot, N.\ L.\ C.\ (2010). On over-fitting in model selection and subsequent selection bias in performance evaluation. \emph{JMLR}, 11, 2079--2107.
+      \begin{minipage}[t]{280mm}
+        \textbf{[3]} Varma, S.\ \& Simon, R.\ (2006). Bias in error estimation when using cross-validation for model selection. \emph{BMC Bioinformatics}, 7, 91.\\[3mm]
+        \textbf{[4]} Cawley, G.\ C.\ \& Talbot, N.\ L.\ C.\ (2010). On over-fitting in model selection and subsequent selection bias in evaluation. \emph{JMLR}, 11, 2079--2107.
       \end{minipage}\par}
     };
 
-  % Bottom-Right Display Tag & Poster ID Box (High-Contrast Gold + White Pill)
-  \node[fill=GoldAccent, draw=white, line width=2pt, rounded corners=5mm, inner sep=5mm, minimum width=180mm, minimum height=84mm, anchor=south east]
-    at ([xshift=-22mm, yshift=14mm]current page.south east) {
-      \begin{minipage}{170mm}
+  % Bottom-Right Display Tag & Poster ID Box (Large High-Contrast Gold + White Pill)
+  \node[fill=GoldAccent, draw=white, line width=2.4pt, rounded corners=5mm, inner sep=5mm, minimum width=196mm, minimum height=102mm, anchor=south east]
+    at ([xshift=-22mm, yshift=15mm]current page.south east) {
+      \begin{minipage}{186mm}
         \centering
-        {\bfseries\fontsize{19}{22}\selectfont\color{DeepTeal} DISPLAY TAG\par}
-        \vspace{2.5mm}
-        \tcbox[enhanced, colback=white, colframe=DeepTeal, boxrule=1.5pt, arc=3mm, left=10mm, right=10mm, top=3mm, bottom=3mm, on line]{%
-          {\bfseries\fontsize{46}{50}\selectfont\color{DeepTeal} M-P1-47}%
-        }\\[3mm]
-        {\bfseries\fontsize{18.5}{22}\selectfont\color{white} Poster ID: ISRC-2026-1506\par}
+        {\bfseries\fontsize{23}{26}\selectfont\color{DeepTeal} DISPLAY TAG\par}
+        \vspace{3mm}
+        \tcbox[enhanced, colback=white, colframe=DeepTeal, boxrule=1.8pt, arc=3.5mm, left=12mm, right=12mm, top=3.5mm, bottom=3.5mm, on line]{%
+          {\bfseries\fontsize{54}{58}\selectfont\color{DeepTeal} M-P1-47}%
+        }\\[3.5mm]
+        {\bfseries\fontsize{22}{26}\selectfont\color{white} Poster ID: ISRC-2026-1506\par}
       \end{minipage}
     };
 \end{tikzpicture}
