@@ -1,8 +1,7 @@
 "use client";
 
-import {
-  CartesianGrid, Legend, Line, LineChart, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis,
-} from "recharts";
+import { CartesianGrid, Legend, Line, LineChart, ReferenceLine, Tooltip, XAxis, YAxis } from "recharts";
+import { ChartBox } from "@/components/charts/chart-box";
 import type { CurvePoint } from "@/lib/api";
 
 export function RocChart({ nested, baseline }: { nested: CurvePoint[]; baseline: CurvePoint[] }) {
@@ -13,8 +12,9 @@ export function RocChart({ nested, baseline }: { nested: CurvePoint[]; baseline:
   }));
 
   return (
-    <ResponsiveContainer width="100%" height={300}>
-      <LineChart data={data} margin={{ top: 12, right: 18, left: 0, bottom: 44 }}>
+    <ChartBox height={300}>
+      {(width, height) => (
+      <LineChart width={width} height={height} data={data} margin={{ top: 12, right: 18, left: 0, bottom: 44 }}>
         <CartesianGrid strokeDasharray="3 3" stroke="var(--border)" />
         <XAxis
           dataKey="fpr"
@@ -47,6 +47,7 @@ export function RocChart({ nested, baseline }: { nested: CurvePoint[]; baseline:
           stroke="var(--primary)"
           strokeWidth={2.5}
           dot={false}
+          isAnimationActive={false}
         />
         <Line
           type="monotone"
@@ -56,6 +57,7 @@ export function RocChart({ nested, baseline }: { nested: CurvePoint[]; baseline:
           strokeWidth={2}
           strokeDasharray="5 3"
           dot={false}
+          isAnimationActive={false}
         />
         <ReferenceLine
           segment={[{ x: 0, y: 0 }, { x: 1, y: 1 }]}
@@ -64,6 +66,7 @@ export function RocChart({ nested, baseline }: { nested: CurvePoint[]; baseline:
           ifOverflow="extendDomain"
         />
       </LineChart>
-    </ResponsiveContainer>
+      )}
+    </ChartBox>
   );
 }

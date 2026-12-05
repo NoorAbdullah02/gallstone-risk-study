@@ -1,14 +1,14 @@
 "use client";
 
-import {
-  CartesianGrid, Legend, ReferenceLine, ResponsiveContainer, Scatter, ScatterChart, Tooltip, XAxis, YAxis,
-} from "recharts";
+import { CartesianGrid, Legend, ReferenceLine, Scatter, ScatterChart, Tooltip, XAxis, YAxis } from "recharts";
+import { ChartBox } from "@/components/charts/chart-box";
 import type { CurvePoint } from "@/lib/api";
 
 export function CalibrationChart({ data }: { data: CurvePoint[] }) {
   return (
-    <ResponsiveContainer width="100%" height={300}>
-      <ScatterChart margin={{ top: 12, right: 18, left: 0, bottom: 44 }}>
+    <ChartBox height={300}>
+      {(width, height) => (
+      <ScatterChart width={width} height={height} margin={{ top: 12, right: 18, left: 0, bottom: 44 }}>
         <CartesianGrid strokeDasharray="3 3" stroke="var(--border)" />
         <XAxis
           dataKey="predicted"
@@ -47,8 +47,10 @@ export function CalibrationChart({ data }: { data: CurvePoint[] }) {
           fill="var(--primary)"
           line={{ stroke: "var(--primary)", strokeWidth: 2 }}
           shape="circle"
+          isAnimationActive={false}
         />
       </ScatterChart>
-    </ResponsiveContainer>
+      )}
+    </ChartBox>
   );
 }

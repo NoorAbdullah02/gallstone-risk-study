@@ -1,6 +1,7 @@
 "use client";
 
-import { Bar, BarChart, Cell, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { Bar, BarChart, Cell, Tooltip, XAxis, YAxis } from "recharts";
+import { ChartBox } from "@/components/charts/chart-box";
 import type { CandidateLeaderboardRow } from "@/lib/api";
 
 const FAMILY_COLORS: Record<string, string> = {
@@ -36,8 +37,9 @@ export function LeaderboardChart({ rows }: { rows: CandidateLeaderboardRow[] }) 
   }));
 
   return (
-    <ResponsiveContainer width="100%" height={360}>
-      <BarChart data={top} layout="vertical" margin={{ top: 8, right: 28, left: 8, bottom: 22 }}>
+    <ChartBox height={360}>
+      {(width, height) => (
+      <BarChart width={width} height={height} data={top} layout="vertical" margin={{ top: 8, right: 28, left: 8, bottom: 22 }}>
         <XAxis
           type="number"
           domain={[0.7, 0.95]}
@@ -55,12 +57,13 @@ export function LeaderboardChart({ rows }: { rows: CandidateLeaderboardRow[] }) 
           labelFormatter={(label) => top.find((t) => t.name === label)?.full ?? String(label)}
           formatter={(v) => (typeof v === "number" ? v.toFixed(4) : v)}
         />
-        <Bar dataKey="auc" radius={[0, 6, 6, 0]}>
+        <Bar dataKey="auc" radius={[0, 6, 6, 0]} isAnimationActive={false}>
           {top.map((row, i) => (
             <Cell key={i} fill={FAMILY_COLORS[row.family] ?? "var(--muted-foreground)"} />
           ))}
         </Bar>
       </BarChart>
-    </ResponsiveContainer>
+      )}
+    </ChartBox>
   );
 }

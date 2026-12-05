@@ -1,12 +1,14 @@
 "use client";
 
-import { Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import { Area, AreaChart, CartesianGrid, Tooltip, XAxis, YAxis } from "recharts";
+import { ChartBox } from "@/components/charts/chart-box";
 import type { CurvePoint } from "@/lib/api";
 
 export function PrChart({ data }: { data: CurvePoint[] }) {
   return (
-    <ResponsiveContainer width="100%" height={300}>
-      <AreaChart data={data} margin={{ top: 12, right: 18, left: 0, bottom: 34 }}>
+    <ChartBox height={300}>
+      {(width, height) => (
+      <AreaChart width={width} height={height} data={data} margin={{ top: 12, right: 18, left: 0, bottom: 34 }}>
         <defs>
           <linearGradient id="prFill" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor="var(--primary)" stopOpacity={0.35} />
@@ -33,8 +35,9 @@ export function PrChart({ data }: { data: CurvePoint[] }) {
           contentStyle={{ background: "var(--card)", border: "1px solid var(--border)", borderRadius: 10, fontSize: 12 }}
           formatter={(v) => (typeof v === "number" ? v.toFixed(3) : v)}
         />
-        <Area type="monotone" dataKey="precision" stroke="var(--primary)" strokeWidth={2.5} fill="url(#prFill)" />
+        <Area type="monotone" dataKey="precision" stroke="var(--primary)" strokeWidth={2.5} fill="url(#prFill)" isAnimationActive={false} />
       </AreaChart>
-    </ResponsiveContainer>
+      )}
+    </ChartBox>
   );
 }

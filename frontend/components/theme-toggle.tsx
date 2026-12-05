@@ -16,7 +16,7 @@ export function ThemeToggle() {
       aria-label={label}
       title={label}
       className={cn(
-        "relative inline-flex h-9 w-9 items-center justify-center rounded-xl border border-border bg-card text-muted-foreground",
+        "relative inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-xl border border-border bg-card text-muted-foreground sm:h-9 sm:w-9",
         "transition-colors hover:bg-muted hover:text-foreground",
         "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50"
       )}

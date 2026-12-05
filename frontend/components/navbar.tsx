@@ -19,15 +19,15 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/80 backdrop-blur-md">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5">
-        <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight">
-          <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-primary text-primary-foreground">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3 sm:px-5 sm:py-3.5">
+        <Link href="/" className="flex shrink-0 items-center gap-2 font-semibold tracking-tight">
+          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-primary text-primary-foreground">
             <Stethoscope className="h-4.5 w-4.5" />
           </span>
-          <span className="text-sm sm:text-base">Gallstone Risk Study</span>
+          <span className="whitespace-nowrap text-[13px] leading-tight sm:text-base">Gallstone Risk Study</span>
         </Link>
-        <div className="flex items-center gap-2">
-          <nav className="flex items-center gap-1 rounded-xl bg-muted p-1">
+        <div className="flex items-center gap-1.5 sm:gap-2">
+          <nav className="flex items-center gap-0.5 rounded-xl bg-muted p-0.5 sm:gap-1 sm:p-1">
           {links.map(({ href, label, icon: Icon }) => {
             const active = pathname === href;
             return (
@@ -35,7 +35,7 @@ export function Navbar() {
                 key={href}
                 href={href}
                 className={cn(
-                  "flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition-colors",
+                  "flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-medium transition-colors sm:px-3",
                   active
                     ? "bg-background text-foreground shadow-sm"
                     : "text-muted-foreground hover:text-foreground"
@@ -54,7 +54,7 @@ export function Navbar() {
             aria-label="Source code on GitHub"
             title="Source code on GitHub"
             className={cn(
-              "inline-flex h-9 w-9 items-center justify-center rounded-xl border border-border bg-card text-muted-foreground",
+              "inline-flex h-8 w-8 items-center justify-center rounded-xl border border-border bg-card text-muted-foreground sm:h-9 sm:w-9",
               "transition-colors hover:bg-muted hover:text-foreground",
               "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50"
             )}

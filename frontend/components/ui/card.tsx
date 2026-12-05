@@ -5,7 +5,7 @@ export function Card({ className, ...props }: HTMLAttributes<HTMLDivElement>) {
   return (
     <div
       className={cn(
-        "card-elevation rounded-2xl border border-border bg-card text-card-foreground",
+        "card-elevation min-w-0 rounded-2xl border border-border bg-card text-card-foreground",
         className
       )}
       {...props}
