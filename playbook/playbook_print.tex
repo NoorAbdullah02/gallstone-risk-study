@@ -107,7 +107,7 @@ Render still suspends a free service when its instance hours run out or the serv
 
 \begin{enumerate}
   \item Keep it awake on the day: point a free uptime pinger at \texttt{/api/health} every 10 minutes, starting the night before.
-  \item Keep the fallback ready: the laptop demo in \S4, plus the GitHub link \url{https://github.com/NoorAbdullah02/gallstone-risk-study} on the poster and on your A4 handout, so a suspended site never blocks a judge.
+  \item Keep the fallback ready: the laptop demo in \S5, plus the GitHub link \url{https://github.com/NoorAbdullah02/gallstone-risk-study} on the poster and on your A4 handout, so a suspended site never blocks a judge.
 \end{enumerate}
 
 Do this \textbf{today}, not on 27 December.
@@ -166,7 +166,39 @@ Point at the poster as you speak --- judges follow hands, not paragraphs.
 \end{enumerate}
 
 % ------------------------------------------------------------- 4
-\sectionpage{4. Live demo script (offline-proof)}{4. Live demo script}
+\sectionpage{4. Chart-by-chart: what to say when a judge points}{4. Chart-by-chart explainer}
+
+A judge will rarely read a caption. They point at one panel and ask ``what is this?'' Give the one line below, then stop --- do not cascade into the next chart unasked.
+
+\textbf{ROC Curve (Figure 1, left).} Ranks how well the model separates sick from healthy at every possible threshold, not just one.\\
+\textit{Say:} ``Pick one sick and one healthy patient at random --- the model ranks the sick one higher 89.6\% of the time. The dashed diagonal is a coin flip; our curve sits well above it everywhere.''
+
+\textbf{Precision--Recall Curve (Figure 1, right).} The harder test when classes are imbalanced: catching real cases (recall) versus not over-flagging healthy ones (precision).\\
+\textit{Say:} ``Average precision is 0.893 against a 0.495 base rate --- almost double what guessing from prevalence alone would give you.''
+
+\textbf{Reliability Diagram (Figure 2, left).} Checks whether a predicted 70\% behaves like 70\% in reality --- calibration, not ranking.\\
+\textit{Say:} ``Our curve tracks the diagonal closely, and Brier score is 0.125 --- the probability itself is trustworthy, not just the ordering.''
+
+\textbf{Confusion Matrix (Figure 2, right).} One frozen snapshot at the 0.50 decision threshold, pooled across every held-out fold.\\
+\textit{Say:} ``140 true negatives, 122 true positives, 21 false positives, 36 false negatives --- 87\% specificity, 77\% sensitivity. We show the errors, not just a headline number.''
+
+\textbf{Per-Fold Stability Strip (Figure 3).} Ten individual held-out results shown separately, not collapsed into one mean.\\
+\textit{Say:} ``Two folds dip near 0.83, two rise above 0.93 --- that spread is the honest picture a single train/test split would hide.''
+
+\textbf{Top Predictors (Figure 4).} Standardized logistic-regression coefficients --- how strongly each feature pushes the prediction once every feature is on the same scale.\\
+\textit{Say:} ``Vitamin D is the single strongest driver, followed by an inflammation--haemoglobin interaction and an age--inflammation interaction --- biologically plausible, not just statistically convenient.''
+
+\textbf{Architecture diagram (Card 8).} Next.js client \ensuremath{\rightarrow} FastAPI \ensuremath{\rightarrow} locked joblib pipeline.\\
+\textit{Say:} ``This isn't a notebook result --- it's one Docker image a judge can open right now and get a real prediction from.''
+
+\textbf{Risk-gauge tiers (Card 8).} Low / Moderate / High bands on the calibrated probability.\\
+\textit{Say:} ``This is how we turn a number into a triage signal a clinician could act on --- not a diagnosis, a prompt to order an ultrasound.''
+
+\vspace{3mm}
+\textbf{If you remember one rule:} name the axis, give the one number, stop. A judge who wants more will ask a follow-up --- and \S6 already has your answer ready.
+
+% ------------------------------------------------------------- 5
+\sectionpage{5. Live demo script (offline-proof)}{5. Live demo script}
 
 Local demo is already verified on your machine:
 
@@ -199,8 +231,8 @@ Then click \textbf{Results} and show the calibration curve and the confusion mat
 
 \textbf{Rules:} pre-load the app before judges arrive; keep a browser tab already on \texttt{/predict}; never type during a demo --- use the three saved cases; have a screen recording as last resort.
 
-% ------------------------------------------------------------- 5
-\sectionpage{5. The eight questions you will be asked}{5. The eight questions}
+% ------------------------------------------------------------- 6
+\sectionpage{6. The eight questions you will be asked}{6. The eight questions}
 
 \textbf{1. ``Why only 0.89? Other posters report 0.99.''}\\
 ``That 0.99 is usually leakage --- scaling or feature selection fitted before the split. When we fit everything inside the fold, 0.89 is what remains. We also drew the fixed baseline at 0.8838 on the same axes, so the gain is visible and honest.''
@@ -218,7 +250,7 @@ Then click \textbf{Results} and show the calibration curve and the confusion mat
 ``The cohort is essentially balanced --- 158 positive, 161 negative --- so no resampling was needed. Decision threshold is 0.50, and the app exposes probability, not just a label.''
 
 \clearpage
-\noindent{\color{teal}\small\bfseries 5. The eight questions you will be asked (continued)}
+\noindent{\color{teal}\small\bfseries 6. The eight questions you will be asked (continued)}
 \par\vspace{2pt}
 {\color{teal}\rule{\textwidth}{1.2pt}}
 \par\vspace{6pt}
@@ -231,8 +263,8 @@ Then click \textbf{Results} and show the calibration curve and the confusion mat
 \textbf{8. ``What would you do next?''}\\
 ``Prospective or external validation on a second hospital's data, a decision-curve analysis to show net clinical benefit at a chosen threshold, and a prospective silent trial where the score is computed but not shown to clinicians.''
 
-% ------------------------------------------------------------- 6
-\sectionpage{6. How the rubric is scored --- and where you win}{6. How the rubric is scored}
+% ------------------------------------------------------------- 7
+\sectionpage{7. How the rubric is scored --- and where you win}{7. How the rubric is scored}
 
 \begin{table}[H]
 \centering
@@ -252,8 +284,8 @@ Impact / applicability & 15\% & The working app + the ``who needs ultrasound'' f
 
 \textbf{Highest-leverage 10 seconds:} the per-fold strip (Figure 3). Point at the two low folds and say ``we show the bad folds too.'' Judges remember that.
 
-% ------------------------------------------------------------- 7
-\sectionpage{7. Day-of checklist}{7. Day-of checklist}
+% ------------------------------------------------------------- 8
+\sectionpage{8. Day-of checklist}{8. Day-of checklist}
 
 \begin{itemize}[label=$\square$,leftmargin=8mm]
   \item Site resumed and \textbf{pinged} at 7:00 AM; QR tested on your own phone from 2\,m away
@@ -265,8 +297,8 @@ Impact / applicability & 15\% & The working app + the ``who needs ultrasound'' f
   \item Arrive 7:15, hang by 7:40, stand \textbf{beside} the poster (not behind it)
 \end{itemize}
 
-% ------------------------------------------------------------- 8
-\sectionpage{8. Never say}{8. Never say}
+% ------------------------------------------------------------- 9
+\sectionpage{9. Never say}{9. Never say}
 
 \begin{itemize}
   \item ``99\% accurate'' / ``AI diagnoses gallstones''
@@ -275,6 +307,6 @@ Impact / applicability & 15\% & The working app + the ``who needs ultrasound'' f
   \item ``It's just a student project'' --- it is a rigorous evaluation with a shipped tool
 \end{itemize}
 
-Replace each with the honest version in \S5. Judges reward the correction; they punish the overclaim.
+Replace each with the honest version in \S6. Judges reward the correction; they punish the overclaim.
 
 \end{document}
