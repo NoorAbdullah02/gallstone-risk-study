@@ -418,7 +418,7 @@
     \begin{tikzpicture}[x=21mm, y=228mm]
       \fill[TealLight, opacity=0.6] (-0.55,0.8425) rectangle (9.55,0.9370);
       \draw[GoldAccent, line width=2.4pt] (-0.55,0.8897) -- (9.55,0.8897);
-      \draw[TextMuted, dashed, line width=1.4pt] (-0.55,0.8838) -- (9.55,0.8838);
+      \draw[TextMuted, dash pattern=on 7pt off 4.2pt, line width=1.7pt] (-0.55,0.8838) -- (9.55,0.8838);
       \foreach \g/\lab in {0.82/0.82,0.86/0.86,0.90/0.90,0.94/0.94} {
         \draw[CardBorder, dashed, line width=0.6pt] (-0.55,\g) -- (9.55,\g);
         \node[anchor=east, font=\fontsize{14}{16}\selectfont\color{TextMuted}] at (-0.72,\g) {\lab};
@@ -533,9 +533,9 @@
       \fill[RiskLow, rounded corners=1.5mm] (0,0) rectangle (72mm,11mm);
       \fill[RiskMod] (74mm,0) rectangle (148mm,11mm);
       \fill[RiskHigh, rounded corners=1.5mm] (150mm,0) rectangle (231mm,11mm);
-      \node[text=white, font=\bfseries\fontsize{15}{18}\selectfont] at (36mm,5.5mm) {LOW $<30\%$};
-      \node[text=DeepTeal, font=\bfseries\fontsize{15}{18}\selectfont] at (111mm,5.5mm) {MODERATE $30$--$60$\%};
-      \node[text=white, font=\bfseries\fontsize{15}{18}\selectfont] at (190.5mm,5.5mm) {HIGH $\ge 60\%$};
+      \node[text=white, font=\bfseries\boldmath\fontsize{15}{18}\selectfont] at (36mm,5.5mm) {LOW $<30\%$};
+      \node[text=DeepTeal, font=\bfseries\boldmath\fontsize{15}{18}\selectfont] at (111mm,5.5mm) {MODERATE $30$--$60$\%};
+      \node[text=white, font=\bfseries\boldmath\fontsize{15}{18}\selectfont] at (190.5mm,5.5mm) {HIGH $\ge 60\%$};
     \end{tikzpicture}
   \end{tcolorbox}
 
