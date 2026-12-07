@@ -79,22 +79,15 @@
   \fill[TealMid] ([yshift=-182mm]current page.north west) rectangle ([yshift=-188mm]current page.north east);
   \fill[GoldAccent] ([yshift=-188mm]current page.north west) rectangle ([yshift=-194mm]current page.north east);
 
-  % Top-Left Logo Box + Date Pill underneath
-  \node[fill=white, draw=GoldAccent, line width=2.4pt, rounded corners=5mm, inner sep=4mm, minimum width=116mm, minimum height=78mm, anchor=north west]
+  % Top-Left Logo Box (10-Year Anniversary Logo only, per official template)
+  \node[fill=white, draw=GoldAccent, line width=2.4pt, rounded corners=5mm, inner sep=4mm, minimum width=116mm, minimum height=108mm, anchor=north west]
     at ([xshift=20mm, yshift=-16mm]current page.north west)
-    {\includegraphics[height=64mm, keepaspectratio]{assets/10-Year_Anniversary_Logo.png}};
-  \node[fill=TealMid, draw=GoldAccent, line width=1.4pt, rounded corners=3mm, inner sep=3mm, minimum width=124mm, anchor=north west, text=GoldLight, font=\bfseries\fontsize{18.5}{22}\selectfont, align=center]
-    at ([xshift=20mm, yshift=-102mm]current page.north west)
-    {28 December 2026\\University of Dhaka};
+    {\includegraphics[height=96mm, keepaspectratio]{assets/10-Year_Anniversary_Logo.png}};
 
-  % Top-Right Logo Box + Tag Pill underneath
-  \node[fill=white, draw=GoldAccent, line width=2.4pt, rounded corners=5mm, inner sep=4mm, minimum width=116mm, minimum height=78mm, anchor=north east]
+  % Top-Right Logo Box (ISRC Conference Logo only, per official template)
+  \node[fill=white, draw=GoldAccent, line width=2.4pt, rounded corners=5mm, inner sep=4mm, minimum width=116mm, minimum height=108mm, anchor=north east]
     at ([xshift=-20mm, yshift=-16mm]current page.north east)
-    {\includegraphics[height=64mm, keepaspectratio]{assets/ISRC_Conference_Logo.png}};
-  \node[fill=GoldAccent, draw=white, line width=1.6pt, rounded corners=3mm, inner sep=3mm, minimum width=124mm, anchor=north east, text=DeepTeal, font=\bfseries\fontsize{18.5}{22}\selectfont, align=center]
-    at ([xshift=-20mm, yshift=-102mm]current page.north east)
-    {Tag: M-P1-47\\ID: ISRC-2026-1506\\[0.8mm]
-     {\fontsize{14.5}{17.5}\selectfont Morning Shift $\cdot$ Hang 7:30--8:00 AM}};
+    {\includegraphics[height=96mm, keepaspectratio]{assets/ISRC_Conference_Logo.png}};
 
   % Conference Badge + Title + Authors + Affiliation (Centered, Full Vertical Fill)
   \node[text=white, align=flush center, text width=540mm, anchor=north]
@@ -605,18 +598,16 @@
     };
 
   % Bottom-Right Display Tag & Poster ID Box (Large High-Contrast Gold + White Pill)
-  \node[fill=GoldAccent, draw=white, line width=2.4pt, rounded corners=5mm, inner sep=4.5mm, minimum width=196mm, minimum height=94mm, anchor=south east]
+  \node[fill=GoldAccent, draw=white, line width=2.4pt, rounded corners=5mm, inner sep=4.5mm, minimum width=196mm, minimum height=86mm, anchor=south east]
     at ([xshift=-20mm, yshift=12mm]current page.south east) {
       \begin{minipage}{186mm}
         \centering
         {\bfseries\fontsize{22}{25}\selectfont\color{DeepTeal} DISPLAY TAG\par}
-        \vspace{2.5mm}
+        \vspace{3mm}
         \tcbox[enhanced, colback=white, colframe=DeepTeal, boxrule=1.8pt, arc=3.5mm, left=12mm, right=12mm, top=3mm, bottom=3mm, on line]{%
           {\bfseries\fontsize{52}{56}\selectfont\color{DeepTeal} M-P1-47}%
-        }\\[3mm]
+        }\\[3.5mm]
         {\bfseries\fontsize{21}{25}\selectfont\color{white} Poster ID: ISRC-2026-1506\par}
-        \vspace{2mm}
-        {\fontsize{15.5}{19}\selectfont\color{DeepTeal} Morning Shift: hang 7:30--8:00 AM $\cdot$ remove 1:00--1:20 PM\par}
       \end{minipage}
     };
 \end{tikzpicture}
